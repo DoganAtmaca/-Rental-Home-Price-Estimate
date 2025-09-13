@@ -1,0 +1,909 @@
+Oda Sayısı,Brüt / Net M2,Bulunduğu Kat,Bina Yaşı,Isınma Tipi,Yakıt Tipi,Cephe,Eşya Durumu,Fiyat,Adres
+6 + 2,500 m2 / 320 m2,Bahçe Katı,11 Yaşında,Kombi,,,Eşyalı Değil,150.000 TL,İzmir / Güzelbahçe / Siteler Mah.
+2 + 1,175 m2 / 90 m2,Bahçe Katı,26 Yaşında,Klima,,"Kuzey, Güney, Doğu, Batı",Eşyalı,50.000 TL,İzmir / Çeşme / Dalyan Mah.
+2 + 1,72 m2 / 60 m2,Ara Kat,Sıfır Bina,Merkezi (Pay Öl...,,,,25.000 TL,İzmir / Buca / İzkent Mah.
+3 + 1,130 m2 / 115 m2,Bahçe Katı,26 Yaşında,Kombi,,,Eşyalı,37.000 TL,İzmir / Bornova / Erzene Mah.
+3 + 1,130 m2 / 120 m2,2. Kat,20 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,24.500 TL,İzmir / Konak / Altıntaş Mah.
+3 + 1,135 m2 / 130 m2,Yüksek Giriş,25 Yaşında,Klima,,,,18.000 TL,İzmir / Karabağlar / Günaltay Mah.
+3 + 1,120 m2 / 110 m2,2. Kat,Sıfır Bina,Kombi,,,,33.000 TL,İzmir / Menemen / Cumhuriyet Mah.
+3 + 1,120 m2 / 110 m2,Yüksek Giriş,20 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,25.000 TL,İzmir / Bornova / İnönü Mah.
+2 + 1,94 m2 / 85 m2,Ara Kat,12 Yaşında,Klima,Elektrik,"Kuzey, Doğu",Eşyalı,16.000 TL,İzmir / Buca / Buca Koop. Mah.
+3 + 1,120 m2 / 110 m2,1. Kat,31 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",,30.000 TL,İzmir / Karabağlar / Muammer Akar Mah.
+1 + 1,50 m2 / 45 m2,4. Kat,3 Yaşında,Klima,,,Eşyalı,20.000 TL,İzmir / Buca / Adatepe Mah.
+3 + 1,130 m2 / 120 m2,Yüksek Giriş,10 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,23.000 TL,İzmir / Buca / Kozağaç Mah.
+1 + 1,60 m2 / 46 m2,2. Kat,5 Yaşında,Merkezi (Pay Öl...,,Doğu,Eşyalı,26.500 TL,İzmir / Bornova / Yeşilova Mah.
+2 + 1,120 m2 / 110 m2,3. Kat,5 Yaşında,Klima,,"Kuzey, Doğu, Batı",Eşyalı Değil,21.000 TL,İzmir / Menderes / Gölcükler Mah.
+4 + 1,296 m2 / 209 m2,,14 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,80.000 TL,İzmir / Güzelbahçe / Yaka Mah.
+2 + 1,190 m2 / 169 m2,Çatı Katı,45 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,38.000 TL,İzmir / Karşıyaka / Donanmacı Mah.
+6 + 1,330 m2 / 230 m2,,Sıfır Bina,Kombi,Doğalgaz,,Eşyalı Değil,220.000 TL,İzmir / Urla / M. Fevzi Çakmak Mah.
+2 + 1,90 m2 / 88 m2,2. Kat,6 Yaşında,Isıtma Yok,Elektrik,,Eşyalı Değil,15.000 TL,İzmir / Torbalı / Ayrancılar Mah.
+2 + 1,90 m2 / 80 m2,3. Kat,45 Yaşında,Klima,Elektrik,Doğu,Eşyalı Değil,23.000 TL,İzmir / Karşıyaka / Tuna Mah.
+3 + 1,140 m2 / 90 m2,,22 Yaşında,Klima,Elektrik,"Güney, Doğu, Batı",Eşyalı,100.000 TL,İzmir / Çeşme / Germiyan Mah.
+3 + 1,125 m2 / 120 m2,4. Kat,31 Yaşında,Kombi,,,,28.000 TL,İzmir / Konak / Güzelyalı Mah.
+1 + 1,75 m2 / 70 m2,1. Kat,9 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı,45.000 TL,İzmir / Karşıyaka / Bostanlı Mah.
+1 + 1,55 m2 / 45 m2,3. Kat,8 Yaşında,Kombi,Doğalgaz,,Eşyalı,14.500 TL,İzmir / Menemen / Gazi Mustafa Kemal Mah.
+3 + 1,125 m2 / 120 m2,Yüksek Giriş,8 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı,45.000 TL,İzmir / Konak / Çankaya Mah.
+3 + 1,175 m2 / 160 m2,2. Kat,11 Yaşında,Kombi,Doğalgaz,"Kuzey, Batı",Eşyalı Değil,50.000 TL,İzmir / Karşıyaka / Yalı Mah.
+1 + 1,50 m2 / 45 m2,Ara Kat,Sıfır Bina,Klima,Elektrik,Güney,Eşyalı,31.500 TL,İzmir / Menderes / Cüneytbey Mah.
+2 + 1,106 m2 / 78 m2,1. Kat,28 Yaşında,Kombi,Doğalgaz,"Kuzey, Batı",Eşyalı Değil,24.000 TL,İzmir / Bornova / Yeşilova Mah.
+2 + 1,110 m2 / 100 m2,Ara Kat,Sıfır Bina,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,32.000 TL,İzmir / Seferihisar / Camikebir Mah.
+3 + 1,145 m2 / 130 m2,2. Kat,27 Yaşında,Kombi,Doğalgaz,"Kuzey, Batı",Eşyalı Değil,35.000 TL,İzmir / Bayraklı / Manavkuyu Mah.
+1 + 0,45 m2 / 39 m2,Ara Kat,Sıfır Bina,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,18.000 TL,İzmir / Selçuk / Zafer Mah.
+3 + 1,120 m2 / 105 m2,2. Kat,31 Yaşında,Isıtma Yok,,"Güney, Batı",Eşyalı Değil,24.000 TL,İzmir / Bayraklı / Manavkuyu Mah.
+3 + 1,150 m2 / 135 m2,2. Kat,27 Yaşında,Jeotermal Isıtm...,,"Kuzey, Güney, Doğu",Eşyalı Değil,35.000 TL,İzmir / Narlıdere / Ilıca Mah.
+2 + 1,150 m2 / 120 m2,1. Kat,11 Yaşında,Soba,,"Kuzey, Güney, Doğu, Batı",Eşyalı,69.000 TL,İzmir / Karaburun / Bozköy Mah.
+3 + 1,2.700 m2 / 140 m2,,6 Yaşında,Isıtma Yok,Elektrik,Kuzey,Eşyalı,39.000 TL,İzmir / Seferihisar / Kavakdere Mah.
+3 + 1,120 m2 / 108 m2,,30 Yaşında,Klima,Elektrik,,Eşyalı,130.000 TL,İzmir / Çeşme / Ovacık Mah.
+3 + 1,116 m2 / 100 m2,5. Kat,5 Yaşında,Kombi,,"Güney, Doğu, Batı",Eşyalı Değil,65.000 TL,İzmir / Güzelbahçe / Yalı Mah.
+3 + 1,140 m2 / 130 m2,4. Kat,31 Yaşında,Isıtma Yok,,,Eşyalı Değil,21.500 TL,İzmir / Konak / Göztepe Mah.
+3 + 10,220 m2 / 180 m2,,Sıfır Bina,Kombi,Doğalgaz,,Eşyalı Değil,61.000 TL,İzmir / Menderes / Altıntepe Mah.
+2 + 1,110 m2 / 100 m2,2. Kat,4 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,29.000 TL,İzmir / Buca / Yaylacık Mah.
+1 + 1,65 m2 / 55 m2,,15 Yaşında,Klima,Elektrik,Doğu,Eşyalı,25.000 TL,İzmir / Dikili / Çandarlı Mah.
+3 + 1,139 m2 / 129 m2,3. Kat,20 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,28.000 TL,İzmir / Bornova / Erzene Mah.
+3 + 1,160 m2 / 150 m2,2. Kat,24 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu",Eşyalı Değil,30.000 TL,İzmir / Buca / Yiğitler Mah.
+3 + 1,135 m2 / 115 m2,7. Kat,31 Yaşında,Kombi,,Batı,Eşyalı Değil,40.000 TL,İzmir / Konak / Barbaros Mah.
+1 + 1,55 m2 / 52 m2,2. Kat,5 Yaşında,Merkezi (Pay Öl...,,"Güney, Batı",Eşyalı,26.000 TL,İzmir / Çiğli / Balatçık Mah.
+2 + 1,60 m2 / 55 m2,2. Kat,9 Yaşında,Kombi,,Doğu,Eşyalı Değil,25.000 TL,İzmir / Buca / Kuruçeşme Mah.
+3 + 1,125 m2 / 110 m2,4. Kat,25 Yaşında,Kombi,Doğalgaz,Doğu,Eşyalı Değil,24.000 TL,İzmir / Konak / Güneşli Mah.
+3 + 1,125 m2 / 115 m2,1. Kat,25 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Batı",Eşyalı Değil,25.000 TL,İzmir / Gaziemir / Atıfbey Mah.
+2 + 1,95 m2 / 90 m2,1. Kat,40 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,25.000 TL,İzmir / Konak / Murat Reis Mah.
+2 + 1,120 m2 / 110 m2,Ara Kat,30 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,40.000 TL,İzmir / Karabağlar / Fahrettin Altay Mah.
+1 + 1,55 m2 / 44 m2,1. Kat,Sıfır Bina,Kombi,Doğalgaz,Güney,Eşyalı Değil,20.000 TL,İzmir / Çiğli / Balatçık Mah.
+1 + 1,55 m2 / 52 m2,Bahçe Katı,4 Yaşında,Klima,,,Eşyalı,16.000 TL,İzmir / Buca / Kuruçeşme Mah.
+2 + 1,90 m2 / 78 m2,2. Kat,15 Yaşında,Kombi,Doğalgaz,"Kuzey, Batı",Eşyalı Değil,21.000 TL,İzmir / Buca / Adatepe Mah.
+1 + 1,50 m2 / 48 m2,En Üst Kat,8 Yaşında,Merkezi,Elektrik,"Güney, Doğu",Eşyalı,30.000 TL,İzmir / Bornova / Kazımdirik Mah.
+2 + 1,90 m2 / 75 m2,Yüksek Giriş,22 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,14.000 TL,İzmir / Karabağlar / Günaltay Mah.
+2 + 1,90 m2 / 80 m2,Zemin,26 Yaşında,Kombi,,"Kuzey, Güney",Eşyalı Değil,18.000 TL,İzmir / Karşıyaka / Zübeyde Hanım Mah.
+1 + 1,45 m2 / 40 m2,4. Kat,10 Yaşında,Klima,Elektrik,"Kuzey, Güney, Doğu, Batı",Eşyalı,15.000 TL,İzmir / Buca / Adatepe Mah.
+2 + 1,90 m2 / 80 m2,1. Kat,15 Yaşında,Isıtma Yok,Elektrik,"Güney, Doğu",Eşyalı Değil,13.000 TL,İzmir / Konak / Saygı Mah.
+2 + 1,110 m2 / 90 m2,,15 Yaşında,Klima,Elektrik,"Güney, Doğu, Batı",Eşyalı Değil,15.000 TL,İzmir / Kemalpaşa / Bağyurdu Yeni Mah.
+3 + 1,150 m2 / 125 m2,5. Kat,12 Yaşında,Kombi,Doğalgaz,,Eşyalı,29.000 TL,İzmir / Bayraklı / Soğukkuyu Mah.
+1 + 1,55 m2 / 50 m2,Yüksek Giriş,31 Yaşında,Klima,,"Kuzey, Doğu",Eşyalı,23.000 TL,İzmir / Balçova / Korutürk Mah.
+3 + 1,140 m2 / 130 m2,4. Kat,40 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu",Eşyalı Değil,28.000 TL,İzmir / Konak / Çankaya Mah.
+2 + 1,100 m2 / 85 m2,4. Kat,25 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,30.000 TL,İzmir / Karşıyaka / Goncalar Mah.
+2 + 1,85 m2 / 80 m2,Giriş Katı,30 Yaşında,Jeotermal Isıtm...,,,Eşyalı Değil,25.000 TL,İzmir / Balçova / Onur Mah.
+3 + 1,120 m2 / 115 m2,4. Kat,36 Yaşında,Kombi,,,Eşyalı Değil,34.000 TL,İzmir / Konak / Güzelyalı Mah.
+3 + 1,115 m2 / 98 m2,1. Kat,30 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",,35.000 TL,İzmir / Karşıyaka / Bostanlı Mah.
+2 + 1,105 m2 / 100 m2,2. Kat,2 Yaşında,Kombi,,,Eşyalı Değil,32.000 TL,İzmir / Seferihisar / Camikebir Mah.
+3 + 1,130 m2 / 115 m2,Ara Kat,29 Yaşında,Kombi,Doğalgaz,Güney,,26.000 TL,İzmir / Buca / İnkılap Mah.
+1 + 1,90 m2 / 75 m2,Yüksek Giriş,20 Yaşında,Kombi,Doğalgaz,Doğu,Eşyalı Değil,25.500 TL,İzmir / Karşıyaka / Dedebaşı Mah.
+2 + 1,110 m2 / 100 m2,2. Kat,20 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı,25.000 TL,İzmir / Bornova / Doğanlar Mah.
+3 + 1,145 m2 / 140 m2,4. Kat,30 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,27.000 TL,İzmir / Karşıyaka / Bahçelievler Mah.
+2 + 2,175 m2 / 170 m2,Yüksek Giriş,25 Yaşında,Kombi,,,Eşyalı Değil,35.000 TL,İzmir / Buca / İnkılap Mah.
+2 + 1,150 m2 / 120 m2,3. Kat,7 Yaşında,Klima,Elektrik,"Doğu, Batı",Eşyalı,65.000 TL,İzmir / Güzelbahçe / Yelki Mah.
+3 + 1,160 m2 / 140 m2,1. Kat,11 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,28.000 TL,İzmir / Karabağlar / Ali Fuat Cebesoy Mah.
+1 + 1,60 m2 / 55 m2,Giriş Katı,11 Yaşında,Klima,Elektrik,,Eşyalı Değil,21.000 TL,İzmir / Buca / Atatürk Mah.
+2 + 1,110 m2 / 95 m2,2. Kat,22 Yaşında,Isıtma Yok,Elektrik,"Güney, Batı",Eşyalı Değil,22.000 TL,İzmir / Bayraklı / Çiçek Mah.
+3 + 1,160 m2 / 140 m2,2. Kat,16 Yaşında,Kombi,,,Eşyalı Değil,26.000 TL,İzmir / Karşıyaka / Zübeyde Hanım Mah.
+2 + 1,80 m2 / 70 m2,3. Kat,1 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,27.000 TL,İzmir / Foça / Mustafa Kemal Atatürk Mah.
+1 + 1,55 m2 / 45 m2,1. Kat,10 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,25.000 TL,İzmir / Karşıyaka / Şemikler Mah.
+4 + 1,273 m2 / 140 m2,Bahçe Katı,21 Yaşında,Klima,,,Eşyalı,140.000 TL,İzmir / Çeşme / Celal Bayar Mah.
+3 + 1,130 m2 / 125 m2,6. Kat,31 Yaşında,Kombi,,,Eşyalı Değil,40.000 TL,İzmir / Karşıyaka / Bostanlı Mah.
+2 + 1,110 m2 / 95 m2,5. Kat,31 Yaşında,Kombi,Doğalgaz,,Eşyalı,36.000 TL,İzmir / Konak / Murat Reis Mah.
+1 + 1,70 m2 / 65 m2,2. Kat,25 Yaşında,Kombi,Doğalgaz,,Eşyalı,24.000 TL,İzmir / Konak / Altıntaş Mah.
+3 + 1,140 m2 / 120 m2,Ara Kat,20 Yaşında,Klima,,,,30.000 TL,İzmir / Menderes / Orta Mah.
+2 + 1,85 m2 / 75 m2,2. Kat,25 Yaşında,Klima,,,Eşyalı Değil,40.000 TL,İzmir / Konak / Alsancak Mah.
+2 + 1,100 m2 / 80 m2,4. Kat,21 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,23.500 TL,İzmir / Bornova / Kazımdirik Mah.
+3 + 1,130 m2 / 125 m2,4. Kat,36 Yaşında,Kombi,,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,30.000 TL,İzmir / Konak / Kılıç Reis Mah.
+2 + 1,110 m2 / 100 m2,Yüksek Giriş,29 Yaşında,Soba,Kömür-Odun,Güney,Eşyalı Değil,15.000 TL,İzmir / Buca / Kozağaç Mah.
+2 + 1,110 m2 / 90 m2,2. Kat,31 Yaşında,Isıtma Yok,,Güney,Eşyalı Değil,27.000 TL,İzmir / Konak / Alsancak Mah.
+2 + 1,90 m2 / 80 m2,3. Kat,40 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,25.000 TL,İzmir / Karşıyaka / Alaybey Mah.
+3 + 1,125 m2 / 120 m2,3. Kat,18 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,20.000 TL,İzmir / Buca / Yenigün Mah.
+2 + 1,110 m2 / 91 m2,3. Kat,21 Yaşında,Isı Pompası,,"Kuzey, Güney, Batı",Eşyalı,100.000 TL,İzmir / Çeşme / Musalla Mah.
+2 + 1,120 m2 / 100 m2,En Üst Kat,15 Yaşında,Jeotermal Isıtm...,Elektrik,"Kuzey, Doğu, Batı",Eşyalı Değil,35.000 TL,İzmir / Dikili / İsmetpaşa Mah.
+3 + 1,130 m2 / 125 m2,2. Kat,15 Yaşında,Isı Pompası,Elektrik,"Kuzey, Güney, Doğu, Batı",Eşyalı,20.000 TL,İzmir / Seferihisar / Turgut Mah.
+3 + 1,120 m2 / 110 m2,4. Kat,35 Yaşında,Isıtma Yok,Elektrik,Güney,Eşyalı Değil,26.000 TL,İzmir / Karşıyaka / Bahçelievler Mah.
+1 + 1,65 m2 / 60 m2,4. Kat,26 Yaşında,Klima,,Batı,Eşyalı,27.000 TL,İzmir / Konak / Alsancak Mah.
+1 + 1,50 m2 / 45 m2,1. Kat,Sıfır Bina,Kombi,Doğalgaz,Güney,Eşyalı,20.000 TL,İzmir / Buca / Atatürk Mah.
+3 + 1,125 m2 / 110 m2,1. Kat,45 Yaşında,Merkezi,,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,37.000 TL,İzmir / Karşıyaka / Atakent Mah.
+1 + 1,55 m2 / 50 m2,1. Kat,1 Yaşında,Kombi,Doğalgaz,Kuzey,Eşyalı Değil,19.500 TL,İzmir / Menemen / Ulus Mah.
+2 + 1,105 m2 / 90 m2,En Üst Kat,23 Yaşında,Isıtma Yok,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,13.500 TL,İzmir / Torbalı / Ayrancılar Mah.
+3 + 1,148 m2 / 135 m2,5. Kat,16 Yaşında,Merkezi (Pay Öl...,Doğalgaz,"Kuzey, Batı",Eşyalı Değil,35.000 TL,İzmir / Çiğli / Ataşehir Mah.
+2 + 1,150 m2 / 140 m2,2. Kat,30 Yaşında,Jeotermal Isıtm...,,"Kuzey, Doğu, Batı",Eşyalı,40.000 TL,İzmir / Balçova / Korutürk Mah.
+1 + 1,65 m2 / 60 m2,Zemin,2 Yaşında,Soba,Kömür-Odun,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,32.000 TL,İzmir / Kemalpaşa / Nazarköy Mah.
+2 + 1,74 m2 / 70 m2,1. Kat,5 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,25.000 TL,İzmir / Bayraklı / Çiçek Mah.
+4 + 2,275 m2 / 250 m2,3. Kat,13 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,110.000 TL,İzmir / Güzelbahçe / Maltepe Mah.
+3 + 1,160 m2 / 140 m2,Villa Katı,14 Yaşında,Kat Kaloriferi,Elektrik,,Eşyalı,300.000 TL,İzmir / Çeşme / Alaçatı Mah.
+3 + 1,115 m2 / 100 m2,7. Kat,26 Yaşında,Kombi,Doğalgaz,"Kuzey, Batı",Eşyalı Değil,21.000 TL,İzmir / Çiğli / Evka - 6 Mah.
+2 + 1,70 m2 / 65 m2,Ara Kat,6 Yaşında,Klima,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı,29.000 TL,İzmir / Buca / Kuruçeşme Mah.
+2 + 1,100 m2 / 90 m2,3. Kat,30 Yaşında,Kombi,Doğalgaz,Doğu,Eşyalı Değil,26.000 TL,İzmir / Buca / Barış Mah.
+3 + 1,105 m2 / 95 m2,Ara Kat,17 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,28.000 TL,İzmir / Çiğli / Yeni Mahalle Mah.
+2 + 1,120 m2 / 100 m2,2. Kat,30 Yaşında,Isıtma Yok,,Güney,Eşyalı Değil,20.000 TL,İzmir / Bayraklı / Fuat Edip Baksı Mah.
+3 + 1,128 m2 / 120 m2,4. Kat,29 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,35.000 TL,İzmir / Bornova / Kazımdirik Mah.
+3 + 1,125 m2 / 120 m2,2. Kat,20 Yaşında,Klima,Elektrik,"Güney, Doğu, Batı",Eşyalı Değil,20.000 TL,İzmir / Karşıyaka / Cumhuriyet Mah.
+1 + 1,55 m2 / 45 m2,4. Kat,1 Yaşında,Klima,,"Güney, Batı",Eşyalı Değil,26.000 TL,İzmir / Bornova / Kazımdirik Mah.
+3 + 1,89 m2 / 85 m2,Ara Kat,40 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,50.000 TL,İzmir / Konak / Güzelyalı Mah.
+3 + 1,150 m2 / 130 m2,,15 Yaşında,Klima,Elektrik,"Kuzey, Güney, Batı",Eşyalı,500.000 TL,İzmir / Çeşme / Alaçatı Mah.
+2 + 1,100 m2 / 86 m2,1. Kat,35 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,40.000 TL,İzmir / Karşıyaka / Bostanlı Mah.
+3 + 1,220 m2 / 130 m2,Bahçe Katı,37 Yaşında,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,35.000 TL,İzmir / Karabağlar / Basın Sitesi Mah.
+3 + 1,120 m2 / 110 m2,3. Kat,9 Yaşında,Kombi,,,,30.000 TL,İzmir / Menemen / Kasımpaşa Mah.
+2 + 1,125 m2 / 100 m2,2. Kat,30 Yaşında,Klima,,,,12.000 TL,İzmir / Ödemiş / Cumhuriyet Mah.
+2 + 1,105 m2 / 95 m2,2. Kat,26 Yaşında,Klima,Elektrik,Güney,Eşyalı,18.000 TL,İzmir / Bayraklı / Emek Mah.
+2 + 1,68 m2 / 65 m2,Bahçe Katı,20 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,20.001 TL,İzmir / Buca / Yıldız Mah.
+3 + 1,125 m2 / 120 m2,Yüksek Giriş,35 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,25.000 TL,İzmir / Konak / Murat Reis Mah.
+3 + 1,140 m2 / 130 m2,5. Kat,11 Yaşında,Kombi,,,Eşyalı Değil,35.000 TL,İzmir / Bayraklı / Soğukkuyu Mah.
+3 + 1,100 m2 / 90 m2,3. Kat,10 Yaşında,Klima,Elektrik,Güney,Eşyalı Değil,25.000 TL,İzmir / Foça / Kazım Dirik Mah.
+2 + 1,95 m2 / 81 m2,2. Kat,Sıfır Bina,Yerden Isıtma,Doğalgaz,"Güney, Batı",Eşyalı Değil,35.000 TL,İzmir / Menderes / Barbaros Mah.
+3 + 1,120 m2 / 110 m2,En Üst Kat,20 Yaşında,Kombi,Doğalgaz,,Eşyalı,60.000 TL,İzmir / Konak / Kültür Mah.
+2 + 1,65 m2 / 58 m2,Yüksek Giriş,Sıfır Bina,Kombi,,"Kuzey, Doğu, Batı",Eşyalı Değil,36.000 TL,İzmir / Karşıyaka / Donanmacı Mah.
+2 + 1,70 m2 / 65 m2,2. Kat,1 Yaşında,Klima,Elektrik,"Kuzey, Güney, Batı",Eşyalı Değil,20.000 TL,İzmir / Foça / Kazım Dirik Mah.
+3 + 1,120 m2 / 100 m2,1. Kat,25 Yaşında,Kombi,Doğalgaz,,Eşyalı,26.000 TL,İzmir / Konak / Altıntaş Mah.
+1 + 1,41 m2 / 32 m2,2. Kat,3 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,19.500 TL,İzmir / Çiğli / Balatçık Mah.
+3 + 1,110 m2 / 90 m2,,26 Yaşında,Klima,Elektrik,"Kuzey, Güney, Doğu, Batı",Eşyalı,35.000 TL,İzmir / Foça / Atatürk Mah.
+2 + 1,81 m2 / 80 m2,2. Kat,Sıfır Bina,Kombi,Doğalgaz,,Eşyalı Değil,25.000 TL,İzmir / Aliağa / Yeni Mah.
+3 + 1,120 m2 / 115 m2,3. Kat,36 Yaşında,Kombi,Doğalgaz,,Eşyalı,40.000 TL,İzmir / Konak / Göztepe Mah.
+3 + 1,130 m2 / 120 m2,1. Kat,16 Yaşında,Kombi,,,Eşyalı Değil,20.000 TL,İzmir / Menemen / Kasımpaşa Mah.
+3 + 1,140 m2 / 110 m2,4. Kat,5 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,42.000 TL,İzmir / Karşıyaka / Demirköprü Mah.
+5 + 2,400 m2 / 240 m2,Bahçe Katı,16 Yaşında,Isıtma Yok,,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,70.000 TL,İzmir / Bornova / Yakaköy Mah.
+3 + 1,150 m2 / 130 m2,2. Kat,28 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,30.000 TL,İzmir / Karabağlar / Basın Sitesi Mah.
+1 + 1,54 m2 / 43 m2,1. Kat,Sıfır Bina,Kombi,Doğalgaz,"Kuzey, Batı",Eşyalı Değil,20.000 TL,İzmir / Menemen / Ulus Mah.
+3 + 1,140 m2 / 130 m2,2. Kat,15 Yaşında,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,38.000 TL,İzmir / Bayraklı / Adalet Mah.
+4 + 1,150 m2 / 130 m2,Villa Katı,13 Yaşında,Kat Kaloriferi,Elektrik,,Eşyalı,200.000 TL,İzmir / Çeşme / Alaçatı Mah.
+1 + 1,45 m2 / 40 m2,5. Kat,15 Yaşında,Merkezi (Pay Öl...,Doğalgaz,Batı,Eşyalı,36.000 TL,İzmir / Karşıyaka / Yalı Mah.
+2 + 1,110 m2 / 100 m2,Ara Kat,30 Yaşında,Klima,,,,12.500 TL,İzmir / Karabağlar / Yunus Emre Mah.
+1 + 1,55 m2 / 50 m2,7. Kat,Sıfır Bina,Kombi,,,Eşyalı,20.000 TL,İzmir / Buca / Çamlıkule Mah.
+1 + 1,60 m2 / 50 m2,Bahçe Katı,20 Yaşında,Soba,Kömür-Odun,,Eşyalı Değil,10.000 TL,İzmir / Bornova / İnönü Mah.
+1 + 1,60 m2 / 45 m2,2. Kat,25 Yaşında,Klima,Elektrik,,Eşyalı,35.000 TL,İzmir / Urla / İskele Mah.
+3 + 1,170 m2 / 160 m2,4. Kat,30 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu",Eşyalı,30.000 TL,İzmir / Karşıyaka / Bahçelievler Mah.
+3 + 1,140 m2 / 120 m2,1. Kat,20 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,40.000 TL,İzmir / Karşıyaka / Bahariye Mah.
+1 + 1,70 m2 / 65 m2,Zemin,25 Yaşında,Isıtma Yok,,,Eşyalı Değil,10.000 TL,İzmir / Çiğli / Şirintepe Mah.
+2 + 1,100 m2 / 90 m2,En Üst Kat,45 Yaşında,Soba,Kömür-Odun,"Güney, Batı",Eşyalı,15.000 TL,İzmir / Buca / Laleli Mah.
+3 + 1,160 m2 / 140 m2,5. Kat,40 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,43.000 TL,İzmir / Konak / Turgut Reis Mah.
+2 + 1,100 m2 / 90 m2,2. Kat,30 Yaşında,Kombi,,,,28.000 TL,İzmir / Konak / Kahramanlar Mah.
+2 + 1,100 m2 / 85 m2,Yüksek Giriş,3 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu",,30.000 TL,İzmir / Torbalı / Yedi Eylül Mah.
+1 + 1,58 m2 / 50 m2,2. Kat,Sıfır Bina,Kombi,,,Eşyalı Değil,21.000 TL,İzmir / Kemalpaşa / Nazarköy Mah.
+2 + 1,95 m2 / 85 m2,Ara Kat,15 Yaşında,Isıtma Yok,,Doğu,Eşyalı Değil,35.000 TL,İzmir / Balçova / Eğitim Mah.
+1 + 1,65 m2 / 60 m2,En Üst Kat,20 Yaşında,Klima,Elektrik,,Eşyalı,3.500 TL,İzmir / Menderes / Çukuraltı Mah.
+2 + 1,85 m2 / 80 m2,4. Kat,40 Yaşında,Belirtilmemiş,Elektrik,Güney,Eşyalı Değil,15.500 TL,İzmir / Konak / Akın Simav Mah.
+2 + 1,100 m2 / 90 m2,2. Kat,31 Yaşında,Klima,Elektrik,,Eşyalı,35.000 TL,İzmir / Konak / Murat Reis Mah.
+1 + 1,85 m2 / 75 m2,4. Kat,31 Yaşında,Merkezi,Doğalgaz,Batı,Eşyalı Değil,17.000 TL,İzmir / Konak / Mimar Sinan Mah.
+5 + 1,170 m2 / 150 m2,Bahçe Katı,25 Yaşında,Klima,,"Doğu, Batı",Eşyalı,35.000 TL,İzmir / Menderes / Orta Mah.
+3 + 1,130 m2 / 125 m2,Yüksek Giriş,35 Yaşında,Klima,Elektrik,Doğu,Eşyalı,25.000 TL,İzmir / Konak / Altıntaş Mah.
+3 + 1,120 m2 / 110 m2,Ara Kat,35 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,30.000 TL,İzmir / Bayraklı / Bayraklı Mah.
+1 + 1,60 m2 / 50 m2,Yüksek Giriş,3 Yaşında,Kombi,,,Eşyalı,20.000 TL,İzmir / Buca / Adatepe Mah.
+3 + 1,145 m2 / 125 m2,5. Kat,Sıfır Bina,Merkezi (Pay Öl...,Doğalgaz,"Güney, Batı",Eşyalı Değil,72.000 TL,İzmir / Konak / Ege Mah.
+3 + 1,120 m2 / 115 m2,2. Kat,25 Yaşında,Isıtma Yok,Elektrik,,Eşyalı Değil,17.000 TL,İzmir / Karabağlar / Maliyeciler Mah.
+2 + 1,90 m2 / 85 m2,1. Kat,15 Yaşında,Kombi,Doğalgaz,"Güney, Batı",Eşyalı Değil,25.000 TL,İzmir / Buca / Adatepe Mah.
+3 + 1,115 m2 / 110 m2,4. Kat,29 Yaşında,Klima,Akaryakıt,"Kuzey, Güney",Eşyalı,25.000 TL,İzmir / Bayraklı / Mansuroğlu Mah.
+1 + 1,55 m2 / 51 m2,Giriş Katı,25 Yaşında,Klima,Elektrik,,,23.000 TL,İzmir / Balçova / Fevzi Çakmak Mah.
+1 + 1,63 m2 / 54 m2,1. Kat,Sıfır Bina,Klima,,Güney,Eşyalı Değil,19.000 TL,İzmir / Çiğli / Balatçık Mah.
+3 + 1,110 m2 / 100 m2,3. Kat,31 Yaşında,Kombi,,,Eşyalı Değil,32.000 TL,İzmir / Karabağlar / Üçkuyular Mah.
+1 + 0,44 m2 / 40 m2,Ara Kat,6 Yaşında,Kombi,Doğalgaz,Batı,Eşyalı,18.500 TL,İzmir / Buca / Kozağaç Mah.
+3 + 1,125 m2 / 115 m2,3. Kat,31 Yaşında,Merkezi,Doğalgaz,,Eşyalı Değil,26.000 TL,İzmir / Konak / Göztepe Mah.
+3 + 1,170 m2 / 130 m2,Yüksek Giriş,26 Yaşında,Kombi,,,Eşyalı Değil,35.000 TL,İzmir / Balçova / Eğitim Mah.
+3 + 1,160 m2 / 127 m2,Ara Kat,20 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,27.000 TL,İzmir / Aliağa / Kültür Mah.
+3 + 1,150 m2 / 110 m2,Yüksek Giriş,30 Yaşında,Klima,Elektrik,,Eşyalı Değil,25.000 TL,İzmir / Balçova / Fevzi Çakmak Mah.
+3 + 1,120 m2 / 110 m2,7. Kat,16 Yaşında,Kombi,,,Eşyalı Değil,20.500 TL,İzmir / Menemen / İstiklal Mah.
+4 + 2,400 m2 / 300 m2,Bahçe Katı,11 Yaşında,Klima,,"Kuzey, Güney, Doğu, Batı",Eşyalı,110.000 TL,İzmir / Çeşme / Ildır Mah.
+3 + 1,120 m2 / 110 m2,Zemin,28 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,30.000 TL,İzmir / Balçova / Eğitim Mah.
+2 + 1,135 m2 / 120 m2,5. Kat,18 Yaşında,Jeotermal Isıtm...,,,,55.000 TL,İzmir / Balçova / Fevzi Çakmak Mah.
+2 + 1,135 m2 / 115 m2,19. Kat,27 Yaşında,Merkezi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,52.000 TL,İzmir / Karşıyaka / Mavişehir Mah.
+1 + 1,55 m2 / 45 m2,4. Kat,Sıfır Bina,Kombi,Doğalgaz,,Eşyalı Değil,21.000 TL,İzmir / Buca / Hürriyet Mah.
+1 + 1,50 m2 / 45 m2,3. Kat,5 Yaşında,Isıtma Yok,,,Eşyalı Değil,18.000 TL,İzmir / Dikili / Çandarlı Mah.
+2 + 1,110 m2 / 90 m2,3. Kat,40 Yaşında,Klima,,Doğu,Eşyalı Değil,25.000 TL,İzmir / Balçova / Eğitim Mah.
+3 + 1,150 m2 / 140 m2,1. Kat,Sıfır Bina,Kombi,,,Eşyalı Değil,32.999 TL,İzmir / Seferihisar / Camikebir Mah.
+2 + 1,75 m2 / 68 m2,En Üst Kat,4 Yaşında,Klima,,,Eşyalı Değil,20.000 TL,İzmir / Foça / Kazım Dirik Mah.
+2 + 1,120 m2 / 95 m2,2. Kat,35 Yaşında,Klima,Elektrik,,Eşyalı,20.000 TL,İzmir / Karşıyaka / Tuna Mah.
+2 + 1,83 m2 / 80 m2,2. Kat,26 Yaşında,Klima,Elektrik,Kuzey,Eşyalı Değil,18.000 TL,İzmir / Konak / Alsancak Mah.
+1 + 0,35 m2 / 30 m2,3. Kat,7 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,15.000 TL,İzmir / Buca / Yıldız Mah.
+2 + 1,115 m2 / 100 m2,Ara Kat,31 Yaşında,Isıtma Yok,Elektrik,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,17.900 TL,İzmir / Konak / Barbaros Mah.
+2 + 1,75 m2 / 65 m2,3. Kat,2 Yaşında,Doğalgaz Sobası,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,20.000 TL,İzmir / Bergama / Fatih Mah.
+2 + 1,60 m2 / 50 m2,Bahçe Katı,8 Yaşında,Merkezi (Pay Öl...,Doğalgaz,Doğu,Eşyalı,18.000 TL,İzmir / Menemen / İnönü Mah.
+1 + 1,86 m2 / 65 m2,11. Kat,12 Yaşında,Merkezi,Doğalgaz,Güney,Eşyalı,47.000 TL,İzmir / Karşıyaka / Yalı Mah.
+3 + 1,170 m2 / 150 m2,En Üst Kat,25 Yaşında,Isıtma Yok,Elektrik,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,21.000 TL,İzmir / Buca / İnkılap Mah.
+2 + 0,100 m2 / 90 m2,4. Kat,30 Yaşında,Isıtma Yok,Elektrik,"Güney, Doğu",Eşyalı Değil,18.000 TL,İzmir / Bornova / Atatürk Mah.
+1 + 1,56 m2 / 49 m2,3. Kat,3 Yaşında,Kombi,,"Güney, Doğu, Batı",Eşyalı Değil,21.500 TL,İzmir / Torbalı / Yedi Eylül Mah.
+3 + 1,135 m2 / 125 m2,9. Kat,21 Yaşında,Kombi,,,Eşyalı,45.000 TL,İzmir / Bornova / Evka 3 Mah.
+2 + 1,100 m2 / 90 m2,Ara Kat,Sıfır Bina,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,23.000 TL,İzmir / Torbalı / Ertuğrul Mah.
+3 + 1,140 m2 / 120 m2,5. Kat,20 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı,22.000 TL,İzmir / Bornova / Kazımdirik Mah.
+3 + 1,130 m2 / 110 m2,3. Kat,2 Yaşında,Belirtilmemiş,Elektrik,,Eşyalı Değil,28.500 TL,İzmir / Foça / Hacıveli Mah.
+3 + 1,100 m2 / 90 m2,1. Kat,21 Yaşında,Isıtma Yok,,,Eşyalı Değil,14.500 TL,İzmir / Konak / Millet Mah.
+1 + 1,60 m2 / 50 m2,3. Kat,7 Yaşında,Merkezi (Pay Öl...,Doğalgaz,Güney,Eşyalı,25.000 TL,İzmir / Torbalı / Yedi Eylül Mah.
+1 + 1,50 m2 / 45 m2,Bahçe Katı,2 Yaşında,Merkezi,Akaryakıt,Güney,Eşyalı,5.000 TL,İzmir / Dikili / Çandarlı Mah.
+3 + 1,200 m2 / 160 m2,,2 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,60.000 TL,İzmir / Seferihisar / Çolak İbrahim Bey Mah.
+2 + 1,180 m2 / 120 m2,En Üst Kat,22 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu, Batı",Eşyalı,25.000 TL,İzmir / Seferihisar / Çolak İbrahim Bey Mah.
+2 + 1,120 m2 / 70 m2,Villa Katı,35 Yaşında,Isıtma Yok,Elektrik,"Doğu, Batı",Eşyalı,85.000 TL,İzmir / Çeşme / Germiyan Mah.
+3 + 1,135 m2 / 130 m2,En Üst Kat,25 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,37.000 TL,İzmir / Buca / Efeler Mah.
+3 + 1,640 m2 / 250 m2,,21 Yaşında,Klima,,,Eşyalı,125.000 TL,İzmir / Urla / Yağcılar Mah.
+3 + 1,125 m2 / 120 m2,1. Kat,20 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu",Eşyalı Değil,32.000 TL,İzmir / Bornova / Erzene Mah.
+1 + 1,45 m2 / 40 m2,1. Kat,9 Yaşında,Klima,Elektrik,,Eşyalı,19.000 TL,İzmir / Buca / Kuruçeşme Mah.
+3 + 1,120 m2 / 100 m2,2. Kat,8 Yaşında,Klima,Elektrik,,Eşyalı Değil,25.000 TL,İzmir / Karabağlar / Basın Sitesi Mah.
+2 + 1,100 m2 / 90 m2,2. Kat,10 Yaşında,Jeotermal Isıtm...,,,Eşyalı Değil,31.000 TL,İzmir / Balçova / Çetin Emeç Mah.
+3 + 1,110 m2 / 90 m2,,32 Yaşında,Isıtma Yok,Doğalgaz,"Kuzey, Güney",Eşyalı,40.000 TL,İzmir / Foça / Mustafa Kemal Atatürk Mah.
+2 + 0,80 m2 / 69 m2,Giriş Katı,14 Yaşında,Kombi,Doğalgaz,Batı,Eşyalı,35.000 TL,İzmir / Karşıyaka / İnönü Mah.
+2 + 1,94 m2 / 89 m2,4. Kat,27 Yaşında,Klima,Elektrik,Batı,Eşyalı,29.000 TL,İzmir / Konak / Mimar Sinan Mah.
+3 + 1,135 m2 / 125 m2,En Üst Kat,35 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,20.000 TL,İzmir / Konak / Atilla Mah.
+3 + 1,350 m2 / 220 m2,,15 Yaşında,Klima,Elektrik,,Eşyalı,50.000 TL,İzmir / Dikili / Çandarlı Mah.
+1 + 1,50 m2 / 45 m2,Yüksek Giriş,1 Yaşında,Kombi,Doğalgaz,,Eşyalı,25.000 TL,İzmir / Buca / Kozağaç Mah.
+2 + 1,90 m2 / 80 m2,2. Kat,26 Yaşında,Kombi,,"Güney, Doğu",Eşyalı,25.000 TL,İzmir / Torbalı / Tepeköy Mah.
+2 + 1,75 m2 / 70 m2,1. Kat,5 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,25.000 TL,İzmir / Buca / Adatepe Mah.
+2 + 1,105 m2 / 95 m2,1. Kat,5 Yaşında,Kombi,,Kuzey,Eşyalı Değil,30.000 TL,İzmir / Çiğli / Küçük Çiğli Mah.
+1 + 0,35 m2 / 30 m2,Bahçe Katı,25 Yaşında,Güneş Enerjisi,Elektrik,,Eşyalı,2.750 TL,İzmir / Dikili / Çandarlı Mah.
+2 + 1,85 m2 / 80 m2,Yüksek Giriş,15 Yaşında,Klima,Elektrik,Kuzey,Eşyalı,225.000 TL,İzmir / Çeşme / 16 Eylül Mah.
+2 + 1,100 m2 / 85 m2,Zemin,20 Yaşında,Klima,,,,12.000 TL,İzmir / Bayraklı / Tepekule Mah.
+2 + 1,85 m2 / 80 m2,4. Kat,27 Yaşında,Kombi,Doğalgaz,Doğu,Eşyalı,36.000 TL,İzmir / Konak / Alsancak Mah.
+4 + 1,130 m2 / 120 m2,6. Kat,43 Yaşında,Merkezi,Doğalgaz,,Eşyalı Değil,55.000 TL,İzmir / Konak / Kültür Mah.
+1 + 1,60 m2 / 55 m2,2. Kat,10 Yaşında,Merkezi (Pay Öl...,Doğalgaz,Güney,Eşyalı,14.000 TL,İzmir / Menemen / İnönü Mah.
+1 + 1,65 m2 / 55 m2,4. Kat,7 Yaşında,Merkezi,Doğalgaz,Güney,Eşyalı,23.000 TL,İzmir / Çiğli / İnönü Mah.
+3 + 1,250 m2 / 120 m2,,14 Yaşında,Klima,Elektrik,"Kuzey, Güney, Doğu, Batı",Eşyalı,150.000 TL,İzmir / Urla / İçmeler Mah.
+1 + 1,49 m2 / 39 m2,Yüksek Giriş,10 Yaşında,Klima,Elektrik,"Doğu, Batı",Eşyalı,20.000 TL,İzmir / Buca / Adatepe Mah.
+2 + 1,80 m2 / 70 m2,Ara Kat,45 Yaşında,Klima,Elektrik,,Eşyalı Değil,23.500 TL,İzmir / Karşıyaka / Alaybey Mah.
+2 + 1,100 m2 / 85 m2,Ara Kat,30 Yaşında,Klima,Elektrik,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,27.000 TL,İzmir / Karabağlar / Üçkuyular Mah.
+3 + 1,150 m2 / 139 m2,Ara Kat,3 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı,26.000 TL,İzmir / Buca / Hürriyet Mah.
+1 + 1,45 m2 / 40 m2,Ara Kat,Sıfır Bina,Kombi,Doğalgaz,Güney,Eşyalı Değil,14.500 TL,İzmir / Menemen / İnönü Mah.
+2 + 1,110 m2 / 100 m2,1. Kat,29 Yaşında,Klima,,,Eşyalı,25.000 TL,İzmir / Konak / Zeytinlik Mah.
+1 + 1,55 m2 / 50 m2,Ara Kat,8 Yaşında,Klima,,,,17.000 TL,İzmir / Buca / Kuruçeşme Mah.
+2 + 2,140 m2 / 110 m2,1. Kat,1 Yaşında,Yerden Isıtma,Doğalgaz,"Doğu, Batı",Eşyalı Değil,35.000 TL,İzmir / Çiğli / Küçük Çiğli Mah.
+1 + 1,40 m2 / 30 m2,1. Kat,1 Yaşında,Merkezi (Pay Öl...,Doğalgaz,Kuzey,Eşyalı Değil,26.000 TL,İzmir / Bornova / Doğanlar Mah.
+3 + 3,226 m2 / 210 m2,,25 Yaşında,Klima,Elektrik,Güney,,50.000 TL,İzmir / Konak / Yeni Mah.
+1 + 1,95 m2 / 90 m2,Yüksek Giriş,3 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,18.000 TL,İzmir / Karabağlar / Ali Fuat Cebesoy Mah.
+2 + 1,75 m2 / 70 m2,Yüksek Giriş,Sıfır Bina,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,19.000 TL,İzmir / Bornova / Doğanlar Mah.
+1 + 1,55 m2 / 40 m2,Bahçe Katı,4 Yaşında,Klima,,"Güney, Doğu",Eşyalı,60.000 TL,İzmir / Çeşme / Cumhuriyet Mah.
+2 + 1,90 m2 / 85 m2,1. Kat,16 Yaşında,Isıtma Yok,Elektrik,"Güney, Doğu, Batı",Eşyalı Değil,11.000 TL,İzmir / Bayraklı / Muhittin Erener Mah.
+2 + 1,90 m2 / 85 m2,Ara Kat,8 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,20.000 TL,İzmir / Torbalı / Muratbey Mah.
+1 + 1,56 m2 / 54 m2,2. Kat,10 Yaşında,Isıtma Yok,,,Eşyalı Değil,18.000 TL,İzmir / Çiğli / Ataşehir Mah.
+1 + 1,56 m2 / 55 m2,2. Kat,30 Yaşında,Kombi,,,,10.000 TL,İzmir / Konak / Mehtap Mah.
+1 + 1,70 m2 / 65 m2,2. Kat,5 Yaşında,Kombi,Doğalgaz,Kuzey,Eşyalı,23.000 TL,İzmir / Buca / Yıldız Mah.
+2 + 1,90 m2 / 80 m2,Zemin,30 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu",Eşyalı Değil,26.500 TL,İzmir / Karabağlar / Bahçelievler Mah.
+1 + 1,45 m2 / 40 m2,Bahçe Katı,3 Yaşında,Kombi,,,Eşyalı,40.000 TL,İzmir / Urla / Güvendik Mah.
+3 + 1,120 m2 / 110 m2,6. Kat,31 Yaşında,Merkezi (Pay Öl...,,"Kuzey, Güney, Batı",Eşyalı Değil,30.000 TL,İzmir / Konak / Göztepe Mah.
+1 + 1,55 m2 / 50 m2,3. Kat,5 Yaşında,Merkezi,,,Eşyalı,22.000 TL,İzmir / Buca / Atatürk Mah.
+2 + 1,100 m2 / 85 m2,3. Kat,1 Yaşında,Kombi,,"Güney, Doğu",Eşyalı Değil,22.000 TL,İzmir / Torbalı / Muratbey Mah.
+3 + 1,120 m2 / 115 m2,2. Kat,35 Yaşında,Kombi,Doğalgaz,Batı,Eşyalı Değil,25.000 TL,İzmir / Konak / Göztepe Mah.
+1 + 1,45 m2 / 35 m2,Zemin,Sıfır Bina,Belirtilmemiş,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,27.000 TL,İzmir / Balçova / Çetin Emeç Mah.
+1 + 0,34 m2 / 28 m2,14. Kat,3 Yaşında,Merkezi (Pay Öl...,,"Kuzey, Batı",Eşyalı,21.000 TL,İzmir / Bornova / Barbaros Mah.
+3 + 1,140 m2 / 130 m2,2. Kat,17 Yaşında,Kombi,,,Eşyalı,32.500 TL,İzmir / Menemen / Mermerli Mah.
+2 + 1,80 m2 / 75 m2,4. Kat,6 Yaşında,Klima,Elektrik,"Kuzey, Güney, Doğu, Batı",Eşyalı,25.000 TL,İzmir / Menderes / Gümüldür Fevzi Çakmak Mah.
+2 + 1,95 m2 / 85 m2,3. Kat,2 Yaşında,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,16.500 TL,İzmir / Torbalı / Kazım Karabekir Mah.
+5 + 1,200 m2 / 169 m2,Teras Katı,5 Yaşında,Kombi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı Değil,30.000 TL,İzmir / Torbalı / Torbalı Mah.
+1 + 1,70 m2 / 60 m2,Çatı Katı,20 Yaşında,Klima,Elektrik,,Eşyalı Değil,20.000 TL,İzmir / Urla / İçmeler Mah.
+3 + 1,240 m2 / 110 m2,,10 Yaşında,Soba,Elektrik,"Kuzey, Doğu, Batı",Eşyalı,40.000 TL,İzmir / Seferihisar / Akarca Mah.
+3 + 1,140 m2 / 120 m2,,9 Yaşında,Klima,Elektrik,Güney,Eşyalı,40.000 TL,İzmir / Çeşme / Ilıca Mah.
+2 + 1,100 m2 / 90 m2,1. Kat,4 Yaşında,Kombi,Doğalgaz,Doğu,Eşyalı,39.900 TL,İzmir / Karşıyaka / Şemikler Mah.
+2 + 1,90 m2 / 64 m2,Bahçe Katı,6 Yaşında,Klima,Elektrik,"Doğu, Batı",Eşyalı,44.000 TL,İzmir / Urla / Gülbahçe Mah.
+3 + 1,120 m2 / 110 m2,Yüksek Giriş,15 Yaşında,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,35.000 TL,İzmir / Balçova / Eğitim Mah.
+4 + 1,160 m2 / 140 m2,,5 Yaşında,Klima,Elektrik,"Kuzey, Güney, Doğu, Batı",Eşyalı,150.000 TL,İzmir / Çeşme / Alaçatı Mah.
+2 + 1,100 m2 / 90 m2,1. Kat,5 Yaşında,Güneş Enerjisi,,,Eşyalı,35.000 TL,İzmir / Dikili / Çandarlı Mah.
+1 + 1,55 m2 / 48 m2,2. Kat,5 Yaşında,Merkezi (Pay Öl...,,Kuzey,Eşyalı,25.000 TL,İzmir / Çiğli / Balatçık Mah.
+3 + 1,120 m2 / 95 m2,3. Kat,28 Yaşında,Klima,Elektrik,Doğu,Eşyalı Değil,18.000 TL,İzmir / Bayraklı / Çay Mah.
+2 + 1,85 m2 / 75 m2,3. Kat,25 Yaşında,Klima,Elektrik,Kuzey,Eşyalı,35.000 TL,İzmir / Foça / Atatürk Mah.
+1 + 1,65 m2 / 60 m2,Yüksek Giriş,8 Yaşında,Merkezi (Pay Öl...,Doğalgaz,,Eşyalı Değil,15.000 TL,İzmir / Menemen / İnönü Mah.
+3 + 1,150 m2 / 137 m2,3. Kat,21 Yaşında,Kombi,,"Doğu, Batı",Eşyalı Değil,25.000 TL,İzmir / Bornova / Mevlana Mah.
+2 + 1,85 m2 / 75 m2,,25 Yaşında,Soba,Elektrik,"Kuzey, Doğu",Eşyalı,6.000 TL,İzmir / Karabağlar / Umut Mah.
+3 + 1,160 m2 / 155 m2,2. Kat,25 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,30.000 TL,İzmir / Buca / Barış Mah.
+2 + 1,120 m2 / 110 m2,5. Kat,10 Yaşında,Klima,,,,14.000 TL,İzmir / Ödemiş / Türkmen Mah.
+3 + 1,120 m2 / 110 m2,2. Kat,25 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,25.000 TL,İzmir / Bornova / Atatürk Mah.
+1 + 1,85 m2 / 70 m2,Ara Kat,35 Yaşında,Kombi,Doğalgaz,Doğu,Eşyalı Değil,25.000 TL,İzmir / Karşıyaka / Goncalar Mah.
+1 + 1,60 m2 / 55 m2,5. Kat,30 Yaşında,Merkezi,Doğalgaz,"Güney, Batı",Eşyalı Değil,35.000 TL,İzmir / Karşıyaka / Atakent Mah.
+1 + 1,60 m2 / 55 m2,Bahçe Katı,35 Yaşında,Isıtma Yok,Elektrik,"Kuzey, Güney",Eşyalı Değil,15.000 TL,İzmir / Urla / İçmeler Mah.
+3 + 1,125 m2 / 110 m2,5. Kat,35 Yaşında,Kombi,,,Eşyalı Değil,33.000 TL,İzmir / Konak / Mimar Sinan Mah.
+2 + 1,70 m2 / 60 m2,2. Kat,6 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,28.000 TL,İzmir / Buca / Akıncılar Mah.
+3 + 1,135 m2 / 125 m2,2. Kat,35 Yaşında,Kombi,Doğalgaz,"Güney, Batı",Eşyalı Değil,23.500 TL,İzmir / Karabağlar / Metin Oktay Mah.
+2 + 1,65 m2 / 60 m2,Yüksek Giriş,Sıfır Bina,Kombi,,,Eşyalı Değil,20.500 TL,İzmir / Buca / Dumlupınar Mah.
+2 + 1,115 m2 / 91 m2,4. Kat,4 Yaşında,Merkezi (Pay Öl...,,,Eşyalı Değil,33.000 TL,İzmir / Çiğli / Yakakent Mah.
+1 + 1,64 m2 / 58 m2,Giriş Katı,25 Yaşında,Soba,Akaryakıt,,Eşyalı Değil,20.000 TL,İzmir / Karabağlar / Basın Sitesi Mah.
+3 + 1,115 m2 / 110 m2,Ara Kat,40 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,25.000 TL,İzmir / Konak / Altıntaş Mah.
+2 + 1,90 m2 / 80 m2,6. Kat,Sıfır Bina,Kombi,Doğalgaz,,Eşyalı Değil,24.000 TL,İzmir / Menemen / Ulus Mah.
+3 + 1,140 m2 / 120 m2,4. Kat,26 Yaşında,Kombi,,"Doğu, Batı",Eşyalı Değil,40.000 TL,İzmir / Karşıyaka / Bahçelievler Mah.
+3 + 1,135 m2 / 115 m2,3. Kat,31 Yaşında,Kombi,,"Kuzey, Doğu, Batı",Eşyalı Değil,43.500 TL,İzmir / Karşıyaka / Bostanlı Mah.
+5 + 1,200 m2 / 180 m2,,11 Yaşında,Kombi,,"Kuzey, Güney, Doğu",Eşyalı,45.000 TL,İzmir / Torbalı / İnönü Mah.
+2 + 1,100 m2 / 85 m2,Bahçe Katı,3 Yaşında,Kombi,,,Eşyalı Değil,18.500 TL,İzmir / Buca / Hürriyet Mah.
+1 + 1,70 m2 / 57 m2,15. Kat,30 Yaşında,Merkezi,Doğalgaz,Batı,Eşyalı,36.000 TL,İzmir / Karşıyaka / Mavişehir Mah.
+3 + 1,140 m2 / 130 m2,5. Kat,16 Yaşında,Kombi,Doğalgaz,"Kuzey, Batı",Eşyalı,45.000 TL,İzmir / Bayraklı / Manavkuyu Mah.
+3 + 1,120 m2 / 100 m2,1. Kat,10 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,23.000 TL,İzmir / Buca / Yaylacık Mah.
+2 + 1,100 m2 / 85 m2,En Üst Kat,25 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,22.000 TL,İzmir / Bornova / Kazımdirik Mah.
+2 + 1,85 m2 / 75 m2,3. Kat,2 Yaşında,Kombi,,"Güney, Doğu",Eşyalı Değil,15.500 TL,İzmir / Torbalı / Atatürk Mah.
+3 + 1,120 m2 / 110 m2,2. Kat,30 Yaşında,Kombi,Doğalgaz,,Eşyalı,32.000 TL,İzmir / Konak / Güzelyalı Mah.
+1 + 1,72 m2 / 60 m2,13. Kat,15 Yaşında,Merkezi,,"Kuzey, Batı",Eşyalı Değil,31.000 TL,İzmir / Karşıyaka / Mavişehir Mah.
+3 + 1,110 m2 / 100 m2,Zemin,30 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,32.000 TL,İzmir / Karabağlar / Basın Sitesi Mah.
+1 + 1,50 m2 / 45 m2,2. Kat,6 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı,22.000 TL,İzmir / Çiğli / Ataşehir Mah.
+3 + 1,100 m2 / 94 m2,2. Kat,30 Yaşında,Belirtilmemiş,,,Eşyalı Değil,20.000 TL,İzmir / Seferihisar / Hıdırlık Mah.
+2 + 1,120 m2 / 100 m2,Giriş Katı,34 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,17.000 TL,İzmir / Konak / Güney Mah.
+3 + 1,110 m2 / 90 m2,4. Kat,36 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,32.000 TL,İzmir / Karşıyaka / Aksoy Mah.
+3 + 1,150 m2 / 125 m2,Bahçe Katı,1 Yaşında,Yerden Isıtma,,"Kuzey, Güney, Doğu, Batı",Eşyalı,75.000 TL,İzmir / Seferihisar / Sığacık Mah.
+2 + 0,100 m2 / 90 m2,5. Kat,35 Yaşında,Kombi,Doğalgaz,Batı,,32.500 TL,İzmir / Konak / Mimar Sinan Mah.
+3 + 1,110 m2 / 100 m2,Yüksek Giriş,34 Yaşında,Kombi,Doğalgaz,Doğu,Eşyalı,30.000 TL,İzmir / Karşıyaka / Dedebaşı Mah.
+3 + 1,145 m2 / 130 m2,Zemin,Sıfır Bina,Yerden Isıtma,,"Güney, Doğu, Batı",Eşyalı Değil,28.000 TL,İzmir / Ödemiş / Süleyman Demirel Mah.
+1 + 1,55 m2 / 50 m2,1. Kat,4 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,17.000 TL,İzmir / Buca / Kozağaç Mah.
+3 + 1,130 m2 / 100 m2,En Üst Kat,20 Yaşında,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,16.500 TL,İzmir / Torbalı / Bahçelievler Mah.
+2 + 1,100 m2 / 85 m2,Ara Kat,1 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,22.500 TL,İzmir / Bergama / Fatih Mah.
+5 + 1,200 m2 / 140 m2,2. Kat,13 Yaşında,Kombi,,,Eşyalı Değil,40.000 TL,İzmir / Dikili / Gazipaşa Mah.
+2 + 1,110 m2 / 100 m2,Yüksek Giriş,25 Yaşında,Soba,Kömür-Odun,Güney,Eşyalı Değil,12.000 TL,İzmir / Bornova / Doğanlar Mah.
+3 + 1,100 m2 / 90 m2,5. Kat,35 Yaşında,Isıtma Yok,,"Güney, Doğu",Eşyalı Değil,27.500 TL,İzmir / Karşıyaka / Bahriye Üçok Mah.
+1 + 1,65 m2 / 55 m2,2. Kat,5 Yaşında,Klima,,,Eşyalı Değil,31.000 TL,İzmir / Bornova / Kazımdirik Mah.
+2 + 1,65 m2 / 55 m2,1. Kat,7 Yaşında,Klima,,,Eşyalı,22.500 TL,İzmir / Buca / Atatürk Mah.
+3 + 1,135 m2 / 130 m2,4. Kat,25 Yaşında,Isıtma Yok,,,,22.000 TL,İzmir / Selçuk / Cumhuriyet Mah.
+2 + 1,95 m2 / 90 m2,Ara Kat,31 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,27.000 TL,İzmir / Konak / Murat Reis Mah.
+3 + 1,135 m2 / 125 m2,7. Kat,5 Yaşında,Kombi,,"Güney, Doğu, Batı",Eşyalı Değil,43.000 TL,İzmir / Karşıyaka / İmbatlı Mah.
+2 + 1,70 m2 / 65 m2,1. Kat,40 Yaşında,Klima,,"Doğu, Batı",Eşyalı Değil,20.000 TL,İzmir / Bornova / Yeşilova Mah.
+3 + 1,135 m2 / 125 m2,4. Kat,2 Yaşında,Kombi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı,45.000 TL,İzmir / Bayraklı / Cengizhan Mah.
+3 + 1,145 m2 / 130 m2,5. Kat,11 Yaşında,Kombi,,"Kuzey, Güney",Eşyalı Değil,43.000 TL,İzmir / Gaziemir / Irmak Mah.
+1 + 1,40 m2 / 35 m2,4. Kat,2 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,15.000 TL,İzmir / Menemen / İnönü Mah.
+4 + 1,160 m2 / 135 m2,Bahçe Katı,1 Yaşında,Merkezi (Pay Öl...,,Doğu,Eşyalı Değil,75.000 TL,İzmir / Gaziemir / Fatih Mah.
+3 + 1,130 m2 / 105 m2,3. Kat,45 Yaşında,Merkezi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,48.000 TL,İzmir / Karşıyaka / Bostanlı Mah.
+3 + 1,130 m2 / 120 m2,En Üst Kat,46 Yaşında,Kombi,Doğalgaz,"Kuzey, Batı",Eşyalı,30.000 TL,İzmir / Bornova / Erzene Mah.
+2 + 1,110 m2 / 100 m2,3. Kat,27 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,19.000 TL,İzmir / Buca / Zafer Mah.
+2 + 1,85 m2 / 75 m2,Bahçe Katı,31 Yaşında,Isıtma Yok,Elektrik,,Eşyalı Değil,15.000 TL,İzmir / Karabağlar / Adnan Süvari Mah.
+2 + 1,75 m2 / 70 m2,3. Kat,4 Yaşında,Kombi,,,Eşyalı Değil,25.000 TL,İzmir / Çiğli / Balatçık Mah.
+1 + 1,43 m2 / 37 m2,10. Kat,2 Yaşında,Merkezi (Pay Öl...,Doğalgaz,Güney,Eşyalı Değil,34.000 TL,İzmir / Bornova / Kazımdirik Mah.
+2 + 1,80 m2 / 70 m2,Zemin,21 Yaşında,Kombi,,,Eşyalı Değil,25.000 TL,İzmir / Bornova / Evka 3 Mah.
+1 + 1,49 m2 / 43 m2,6. Kat,4 Yaşında,Kombi,Doğalgaz,Batı,Eşyalı Değil,21.000 TL,İzmir / Çiğli / Balatçık Mah.
+2 + 1,85 m2 / 75 m2,2. Kat,5 Yaşında,Kombi,,"Kuzey, Batı",Eşyalı Değil,32.000 TL,İzmir / Karşıyaka / Şemikler Mah.
+3 + 1,160 m2 / 145 m2,3. Kat,5 Yaşında,Kombi,,"Doğu, Batı",Eşyalı Değil,25.000 TL,İzmir / Torbalı / Muratbey Mah.
+2 + 1,150 m2 / 105 m2,21 ve üzeri,3 Yaşında,Merkezi (Pay Öl...,,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,45.000 TL,İzmir / Bornova / Barbaros Mah.
+2 + 1,100 m2 / 80 m2,6. Kat,11 Yaşında,Merkezi (Pay Öl...,,"Kuzey, Güney, Doğu",Eşyalı Değil,25.000 TL,İzmir / Çiğli / Atatürk Mah.
+2 + 1,80 m2 / 70 m2,2. Kat,3 Yaşında,Klima,,,Eşyalı,35.000 TL,İzmir / Urla / Kuşçular Mah.
+3 + 1,315 m2 / 120 m2,,6 Yaşında,Klima,Elektrik,"Kuzey, Güney, Doğu, Batı",Eşyalı,150.000 TL,İzmir / Çeşme / Şifne Mah.
+2 + 1,120 m2 / 110 m2,2. Kat,26 Yaşında,Kombi,,"Kuzey, Batı",Eşyalı Değil,22.000 TL,İzmir / Buca / Göksu Mah.
+2 + 1,100 m2 / 90 m2,4. Kat,8 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,22.000 TL,İzmir / Bayraklı / R. Şevket İnce Mah.
+3 + 1,110 m2 / 100 m2,Zemin,30 Yaşında,Jeotermal Isıtm...,,,Eşyalı,35.000 TL,İzmir / Balçova / Onur Mah.
+4 + 1,110 m2 / 95 m2,,3 Yaşında,Kombi,Elektrik,"Kuzey, Doğu, Batı",Eşyalı Değil,33.000 TL,İzmir / Ödemiş / Birgi Mah.
+2 + 1,65 m2 / 60 m2,Yüksek Giriş,5 Yaşında,Klima,Elektrik,,Eşyalı,26.000 TL,İzmir / Çiğli / Balatçık Mah.
+1 + 1,55 m2 / 50 m2,5. Kat,7 Yaşında,Merkezi (Pay Öl...,Doğalgaz,Güney,Eşyalı,26.500 TL,İzmir / Çiğli / Balatçık Mah.
+3 + 1,130 m2 / 120 m2,3. Kat,16 Yaşında,Kombi,,,Eşyalı Değil,41.500 TL,İzmir / Narlıdere / Çatalkaya Mah.
+1 + 1,53 m2 / 47 m2,Yüksek Giriş,Sıfır Bina,Kombi,Doğalgaz,Doğu,Eşyalı Değil,15.000 TL,İzmir / Menemen / Zeytinlik Mah.
+3 + 1,130 m2 / 120 m2,Ara Kat,30 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,30.000 TL,İzmir / Konak / Güneşli Mah.
+1 + 1,65 m2 / 55 m2,Giriş Katı,Sıfır Bina,Kombi,Doğalgaz,,Eşyalı Değil,32.000 TL,İzmir / Konak / Mimar Sinan Mah.
+2 + 1,100 m2 / 90 m2,Zemin,15 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,20.000 TL,İzmir / Çiğli / Balatçık Mah.
+2 + 1,100 m2 / 95 m2,Ara Kat,35 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,24.000 TL,İzmir / Karabağlar / Sevgi Mah.
+4 + 1,180 m2 / 140 m2,Bahçe Katı,4 Yaşında,Kombi,,"Kuzey, Güney, Batı",Eşyalı Değil,60.000 TL,İzmir / Menderes / Mithatpaşa Mah.
+2 + 1,95 m2 / 85 m2,2. Kat,Sıfır Bina,Kombi,Doğalgaz,,Eşyalı Değil,25.000 TL,İzmir / Karabağlar / Çalıkuşu Mah.
+4 + 1,232 m2 / 190 m2,,30 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,165.000 TL,İzmir / Karşıyaka / Mavişehir Mah.
+2 + 1,67 m2 / 65 m2,Ara Kat,28 Yaşında,Belirtilmemiş,Elektrik,"Kuzey, Güney, Batı",Eşyalı,21.000 TL,İzmir / Bornova / Evka 4 Mah.
+3 + 1,110 m2 / 90 m2,2. Kat,22 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,35.000 TL,İzmir / Karşıyaka / Yalı Mah.
+2 + 1,90 m2 / 75 m2,2. Kat,1 Yaşında,Yerden Isıtma,,,,40.000 TL,İzmir / Urla / Kalabak Mah.
+2 + 1,98 m2 / 84 m2,2. Kat,5 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,26.000 TL,İzmir / Çiğli / Esentepe Mah.
+1 + 1,55 m2 / 50 m2,5. Kat,35 Yaşında,Isıtma Yok,,"Kuzey, Batı",Eşyalı Değil,14.000 TL,İzmir / Çiğli / Ahmet Taner Kışlalı Mah.
+3 + 1,120 m2 / 110 m2,Ara Kat,16 Yaşında,Kombi,,"Doğu, Batı",Eşyalı Değil,18.000 TL,İzmir / Bornova / Mevlana Mah.
+2 + 1,75 m2 / 65 m2,4. Kat,25 Yaşında,Klima,Elektrik,"Kuzey, Güney, Doğu",Eşyalı,20.000 TL,İzmir / Menderes / Gümüldür Fevzi Çakmak Mah.
+3 + 1,135 m2 / 120 m2,7. Kat,25 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,28.000 TL,İzmir / Çiğli / Evka - 2 Mah.
+1 + 1,43 m2 / 39 m2,2. Kat,Sıfır Bina,Kombi,Doğalgaz,Batı,Eşyalı,27.000 TL,İzmir / Çiğli / Balatçık Mah.
+3 + 0,120 m2 / 110 m2,1. Kat,35 Yaşında,Kombi,,"Kuzey, Güney, Doğu, Batı",,48.000 TL,İzmir / Konak / Turgut Reis Mah.
+3 + 1,90 m2 / 85 m2,Yüksek Giriş,10 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,30.000 TL,İzmir / Buca / Akıncılar Mah.
+2 + 0,70 m2 / 65 m2,Kot 1,11 Yaşında,Klima,,,Eşyalı,20.000 TL,İzmir / Buca / Adatepe Mah.
+3 + 1,145 m2 / 140 m2,2. Kat,16 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,50.000 TL,İzmir / Buca / Kozağaç Mah.
+1 + 1,65 m2 / 55 m2,Bahçe Katı,8 Yaşında,Klima,Elektrik,Kuzey,Eşyalı,24.500 TL,İzmir / Urla / Gülbahçe Mah.
+3 + 1,137 m2 / 130 m2,2. Kat,1 Yaşında,Kombi,Doğalgaz,Güney,,33.000 TL,İzmir / Bayraklı / R. Şevket İnce Mah.
+3 + 1,129 m2 / 110 m2,6. Kat,22 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Batı",Eşyalı Değil,30.000 TL,İzmir / Buca / Barış Mah.
+1 + 1,55 m2 / 46 m2,3. Kat,Sıfır Bina,Yerden Isıtma,,,Eşyalı Değil,28.000 TL,İzmir / Gaziemir / Gazi Mah.
+3 + 1,147 m2 / 110 m2,,7 Yaşında,Klima,,"Kuzey, Güney, Doğu, Batı",Eşyalı,450.000 TL,İzmir / Çeşme / Ilıca Mah.
+5 + 2,350 m2 / 330 m2,,1 Yaşında,VRV,,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,135.000 TL,İzmir / Urla / Yenice Mah.
+1 + 1,48 m2 / 45 m2,3. Kat,Sıfır Bina,Kombi,,,Eşyalı Değil,22.000 TL,İzmir / Çiğli / Sasallı Merkez Mah.
+2 + 0,50 m2 / 45 m2,1. Kat,9 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,20.000 TL,İzmir / Buca / Atatürk Mah.
+2 + 1,100 m2 / 90 m2,3. Kat,16 Yaşında,Kombi,,,Eşyalı Değil,17.000 TL,İzmir / Bornova / Doğanlar Mah.
+3 + 1,200 m2 / 160 m2,Zemin,10 Yaşında,Kombi,Doğalgaz,"Güney, Batı",Eşyalı Değil,26.000 TL,İzmir / Ödemiş / Atatürk Mah.
+1 + 1,65 m2 / 60 m2,Giriş Katı,30 Yaşında,Soba,Kömür-Odun,,Eşyalı Değil,15.000 TL,İzmir / Çiğli / Egekent Mah.
+3 + 1,120 m2 / 110 m2,4. Kat,36 Yaşında,Kombi,,,Eşyalı Değil,27.000 TL,İzmir / Karabağlar / Esenyalı Mah.
+2 + 1,80 m2 / 70 m2,En Üst Kat,10 Yaşında,Klima,,"Kuzey, Doğu",Eşyalı Değil,20.000 TL,İzmir / Menderes / Orta Mah.
+2 + 1,100 m2 / 85 m2,1. Kat,5 Yaşında,Merkezi (Pay Öl...,,,Eşyalı Değil,40.000 TL,İzmir / Çiğli / Ataşehir Mah.
+1 + 1,70 m2 / 50 m2,4. Kat,Sıfır Bina,Merkezi (Pay Öl...,Doğalgaz,Güney,Eşyalı,33.000 TL,İzmir / Konak / Umurbey Mah.
+2 + 1,95 m2 / 90 m2,Zemin,35 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,21.000 TL,İzmir / Konak / Kılıç Reis Mah.
+1 + 1,73 m2 / 46 m2,17. Kat,Sıfır Bina,Merkezi (Pay Öl...,Doğalgaz,Doğu,Eşyalı Değil,30.000 TL,İzmir / Konak / Ege Mah.
+2 + 1,75 m2 / 65 m2,Yüksek Giriş,4 Yaşında,Kombi,Doğalgaz,Batı,Eşyalı Değil,24.000 TL,İzmir / Karşıyaka / Şemikler Mah.
+3 + 1,90 m2 / 85 m2,Yüksek Giriş,25 Yaşında,Kombi,Doğalgaz,"Güney, Batı",Eşyalı Değil,30.000 TL,İzmir / Çiğli / Ataşehir Mah.
+2 + 1,95 m2 / 85 m2,3. Kat,26 Yaşında,Klima,Elektrik,,Eşyalı,22.000 TL,İzmir / Aliağa / Kazım Dirik Mah.
+1 + 1,55 m2 / 50 m2,5. Kat,38 Yaşında,Isıtma Yok,,"Kuzey, Doğu",Eşyalı Değil,16.000 TL,İzmir / Çiğli / Ahmet Taner Kışlalı Mah.
+3 + 1,200 m2 / 170 m2,,8 Yaşında,Klima,Elektrik,,Eşyalı,350.000 TL,İzmir / Çeşme / Alaçatı Mah.
+1 + 1,50 m2 / 40 m2,1. Kat,10 Yaşında,Kombi,Doğalgaz,"Kuzey, Batı",Eşyalı,28.000 TL,İzmir / Karşıyaka / İnönü Mah.
+2 + 1,90 m2 / 85 m2,4. Kat,2 Yaşında,Kombi,,,,20.000 TL,İzmir / Torbalı / Muratbey Mah.
+4 + 1,145 m2 / 120 m2,4. Kat,12 Yaşında,Klima,,,Eşyalı Değil,32.000 TL,İzmir / Dikili / İsmetpaşa Mah.
+2 + 1,100 m2 / 95 m2,Zemin,40 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,18.000 TL,İzmir / Konak / Kemal Reis Mah.
+2 + 1,120 m2 / 110 m2,1. Kat,10 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,23.000 TL,İzmir / Buca / Çamlıkule Mah.
+2 + 1,79 m2 / 75 m2,1. Kat,26 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,20.000 TL,İzmir / Buca / Hürriyet Mah.
+2 + 1,130 m2 / 120 m2,Yüksek Giriş,8 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,20.000 TL,İzmir / Torbalı / Ertuğrul Mah.
+2 + 1,130 m2 / 120 m2,3. Kat,30 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı,35.000 TL,İzmir / Buca / Efeler Mah.
+2 + 1,100 m2 / 90 m2,1. Kat,40 Yaşında,Kombi,Doğalgaz,,Eşyalı,35.000 TL,İzmir / Konak / Çankaya Mah.
+2 + 1,70 m2 / 65 m2,3. Kat,5 Yaşında,Merkezi (Pay Öl...,,,,32.000 TL,İzmir / Buca / Kuruçeşme Mah.
+2 + 1,55 m2 / 45 m2,1. Kat,2 Yaşında,Kombi,Doğalgaz,Doğu,Eşyalı Değil,17.000 TL,İzmir / Menemen / Gazi Mustafa Kemal Mah.
+3 + 1,140 m2 / 130 m2,3. Kat,25 Yaşında,Klima,Elektrik,Kuzey,Eşyalı Değil,35.000 TL,İzmir / Konak / Alsancak Mah.
+3 + 1,170 m2 / 155 m2,2. Kat,16 Yaşında,Kombi,,,Eşyalı Değil,29.500 TL,İzmir / Buca / Menderes Mah.
+2 + 1,85 m2 / 75 m2,1. Kat,26 Yaşında,Kombi,,,Eşyalı Değil,19.000 TL,İzmir / Buca / Çağdaş Mah.
+2 + 1,88 m2 / 77 m2,Yüksek Giriş,3 Yaşında,Kombi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı,25.000 TL,İzmir / Bergama / Gaziosmanpaşa Mah.
+1 + 0,60 m2 / 54 m2,1. Kat,Sıfır Bina,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",,23.000 TL,İzmir / Buca / Vali Rahmi Bey Mah.
+3 + 1,150 m2 / 135 m2,En Üst Kat,35 Yaşında,Isıtma Yok,Elektrik,"Kuzey, Güney, Doğu, Batı",,15.500 TL,İzmir / Buca / Efeler Mah.
+3 + 1,100 m2 / 95 m2,3. Kat,30 Yaşında,Klima,Elektrik,,Eşyalı,28.000 TL,İzmir / Konak / Kültür Mah.
+3 + 1,145 m2 / 135 m2,2. Kat,21 Yaşında,Kombi,,,Eşyalı Değil,44.000 TL,İzmir / Bornova / Erzene Mah.
+2 + 1,134 m2 / 111 m2,2. Kat,30 Yaşında,Merkezi,Doğalgaz,"Kuzey, Güney, Doğu",Eşyalı Değil,42.500 TL,İzmir / Karşıyaka / Donanmacı Mah.
+1 + 1,75 m2 / 65 m2,4. Kat,Sıfır Bina,Kombi,,,Eşyalı Değil,21.000 TL,İzmir / Tire / Adnan Menderes Mah.
+1 + 1,55 m2 / 50 m2,2. Kat,2 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,16.000 TL,İzmir / Buca / Yaylacık Mah.
+1 + 1,80 m2 / 40 m2,21 ve üzeri,4 Yaşında,Merkezi (Pay Öl...,Doğalgaz,"Kuzey, Güney, Doğu, Batı",,22.000 TL,İzmir / Bornova / Barbaros Mah.
+1 + 1,56 m2 / 47 m2,4. Kat,Sıfır Bina,Merkezi (Pay Öl...,Doğalgaz,,Eşyalı Değil,16.000 TL,İzmir / Torbalı / Ertuğrul Mah.
+2 + 1,85 m2 / 75 m2,Bahçe Katı,3 Yaşında,Kombi,,"Doğu, Batı",Eşyalı,35.000 TL,İzmir / Foça / Mustafa Kemal Atatürk Mah.
+2 + 1,90 m2 / 85 m2,4. Kat,40 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu",Eşyalı Değil,21.000 TL,İzmir / Bayraklı / Bayraklı Mah.
+1 + 1,150 m2 / 120 m2,3. Kat,40 Yaşında,Isıtma Yok,,,Eşyalı Değil,22.000 TL,İzmir / Balçova / Eğitim Mah.
+3 + 1,200 m2 / 178 m2,5. Kat,20 Yaşında,Kombi,,,,25.000 TL,İzmir / Ödemiş / Atatürk Mah.
+2 + 1,145 m2 / 135 m2,3. Kat,30 Yaşında,Kombi,Elektrik,"Kuzey, Güney",Eşyalı Değil,30.000 TL,İzmir / Buca / Güven Mah.
+1 + 1,56 m2 / 51 m2,2. Kat,Sıfır Bina,Merkezi (Pay Öl...,Doğalgaz,,Eşyalı Değil,16.000 TL,İzmir / Torbalı / Ertuğrul Mah.
+1 + 1,35 m2 / 32 m2,4. Kat,3 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,28.000 TL,İzmir / Karşıyaka / Yalı Mah.
+2 + 1,110 m2 / 90 m2,7. Kat,26 Yaşında,Kombi,,,Eşyalı Değil,25.000 TL,İzmir / Bayraklı / Manavkuyu Mah.
+2 + 1,100 m2 / 95 m2,3. Kat,5 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,22.000 TL,İzmir / Buca / Kuruçeşme Mah.
+3 + 1,110 m2 / 100 m2,4. Kat,31 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,25.000 TL,İzmir / Konak / Kılıç Reis Mah.
+1 + 1,45 m2 / 40 m2,Zemin,30 Yaşında,Klima,Elektrik,,Eşyalı Değil,15.000 TL,İzmir / Karabağlar / Kazım Karabekir Mah.
+1 + 1,65 m2 / 55 m2,3. Kat,4 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı,25.000 TL,İzmir / Buca / Yaylacık Mah.
+2 + 1,94 m2 / 89 m2,3. Kat,30 Yaşında,Klima,Elektrik,Doğu,Eşyalı,16.500 TL,İzmir / Konak / Mehmet Akif Mah.
+1 + 1,49 m2 / 45 m2,Ara Kat,1 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,17.000 TL,İzmir / Buca / Gaziler Mah.
+5 + 2,225 m2 / 190 m2,,8 Yaşında,Kombi,Elektrik,"Kuzey, Doğu, Batı",Eşyalı,300.000 TL,İzmir / Çeşme / Ardıç Mah.
+1 + 1,53 m2 / 47 m2,1. Kat,15 Yaşında,Klima,Elektrik,Doğu,Eşyalı,18.000 TL,İzmir / Konak / Kahramanlar Mah.
+1 + 1,60 m2 / 50 m2,Yüksek Giriş,4 Yaşında,Isıtma Yok,Elektrik,Doğu,Eşyalı Değil,13.000 TL,İzmir / Bayraklı / Muhittin Erener Mah.
+3 + 1,140 m2 / 120 m2,Kot 2,10 Yaşında,Kombi,Doğalgaz,"Güney, Batı",Eşyalı Değil,35.000 TL,İzmir / Balçova / Eğitim Mah.
+2 + 1,85 m2 / 70 m2,2. Kat,21 Yaşında,Kombi,,Kuzey,Eşyalı,30.000 TL,İzmir / Karşıyaka / Yalı Mah.
+1 + 1,60 m2 / 55 m2,1. Kat,2 Yaşında,Klima,Elektrik,Kuzey,Eşyalı,300.000 TL,İzmir / Çeşme / Dalyan Mah.
+10 + 2,1.800 m2 / 1.000 m2,Bahçe Katı,1 Yaşında,Isı Pompası,,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,225.000 TL,İzmir / Bornova / Yakaköy Mah.
+3 + 1,135 m2 / 134 m2,2. Kat,25 Yaşında,Jeotermal Isıtm...,,,Eşyalı,35.000 TL,İzmir / Balçova / Teleferik Mah.
+3 + 1,145 m2 / 130 m2,2. Kat,45 Yaşında,Merkezi (Pay Öl...,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,40.000 TL,İzmir / Konak / Göztepe Mah.
+2 + 1,90 m2 / 76 m2,4. Kat,36 Yaşında,Klima,Elektrik,"Kuzey, Güney",Eşyalı Değil,20.000 TL,İzmir / Karşıyaka / Alaybey Mah.
+3 + 1,120 m2 / 106 m2,En Üst Kat,18 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,26.000 TL,İzmir / Buca / Kuruçeşme Mah.
+3 + 1,130 m2 / 127 m2,3. Kat,20 Yaşında,Klima,Elektrik,"Kuzey, Güney, Doğu, Batı",Eşyalı,30.000 TL,İzmir / Bornova / Erzene Mah.
+1 + 1,90 m2 / 80 m2,2. Kat,12 Yaşında,Kombi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı Değil,28.000 TL,İzmir / Karabağlar / Muammer Akar Mah.
+5 + 2,450 m2 / 398 m2,9. Kat,13 Yaşında,Jeotermal Isıtm...,,"Kuzey, Güney, Batı",Eşyalı Değil,130.000 TL,İzmir / Balçova / Korutürk Mah.
+3 + 1,135 m2 / 130 m2,3. Kat,25 Yaşında,Jeotermal Isıtm...,,,Eşyalı,45.000 TL,İzmir / Balçova / Fevzi Çakmak Mah.
+3 + 1,122 m2 / 117 m2,4. Kat,37 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,35.000 TL,İzmir / Bornova / Kazımdirik Mah.
+3 + 1,120 m2 / 110 m2,Kot 2,35 Yaşında,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,24.000 TL,İzmir / Konak / Göztepe Mah.
+5 + 1,490 m2 / 450 m2,,4 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,225.000 TL,İzmir / Güzelbahçe / Kahramandere Mah.
+1 + 1,55 m2 / 40 m2,Yüksek Giriş,5 Yaşında,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı,21.000 TL,İzmir / Buca / Adatepe Mah.
+3 + 1,120 m2 / 105 m2,Yüksek Giriş,45 Yaşında,Kombi,Doğalgaz,Güney,,30.000 TL,İzmir / Konak / Piri Reis Mah.
+1 + 1,55 m2 / 50 m2,1. Kat,5 Yaşında,VRV,,"Kuzey, Batı",Eşyalı Değil,30.000 TL,İzmir / Bornova / Kazımdirik Mah.
+2 + 1,100 m2 / 85 m2,Giriş Katı,35 Yaşında,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı,34.000 TL,İzmir / Bornova / Kazımdirik Mah.
+3 + 1,150 m2 / 145 m2,2. Kat,20 Yaşında,Jeotermal Isıtm...,Elektrik,"Kuzey, Güney",Eşyalı Değil,30.000 TL,İzmir / Balçova / Fevzi Çakmak Mah.
+3 + 1,140 m2 / 135 m2,3. Kat,25 Yaşında,Jeotermal Isıtm...,,,Eşyalı Değil,35.000 TL,İzmir / Balçova / Onur Mah.
+2 + 1,95 m2 / 90 m2,Ara Kat,25 Yaşında,Klima,Elektrik,"Doğu, Batı",Eşyalı Değil,23.000 TL,İzmir / Bornova / Rafet Paşa Mah.
+3 + 1,130 m2 / 115 m2,1. Kat,3 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu",Eşyalı Değil,20.000 TL,İzmir / Çiğli / Şirintepe Mah.
+3 + 1,95 m2 / 90 m2,3. Kat,35 Yaşında,Klima,,"Doğu, Batı",Eşyalı,21.000 TL,İzmir / Gaziemir / Emrez Mah.
+2 + 1,90 m2 / 80 m2,Yüksek Giriş,31 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,20.000 TL,İzmir / Konak / Murat Reis Mah.
+3 + 1,115 m2 / 110 m2,3. Kat,26 Yaşında,Kombi,,"Güney, Doğu, Batı",Eşyalı Değil,30.000 TL,İzmir / Bornova / Kazımdirik Mah.
+2 + 1,79 m2 / 75 m2,Yüksek Giriş,16 Yaşında,Isıtma Yok,Elektrik,"Güney, Doğu, Batı",Eşyalı Değil,30.000 TL,İzmir / Urla / Yaka Mah.
+3 + 1,99 m2 / 91 m2,Ara Kat,45 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,25.000 TL,İzmir / Konak / Akın Simav Mah.
+3 + 1,145 m2 / 135 m2,Yüksek Giriş,Sıfır Bina,Kombi,Doğalgaz,"Güney, Batı",Eşyalı Değil,22.000 TL,İzmir / Menemen / Ahıhıdır Mah.
+3 + 1,95 m2 / 90 m2,2. Kat,44 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,28.000 TL,İzmir / Karşıyaka / Nergiz Mah.
+2 + 1,85 m2 / 80 m2,1. Kat,1 Yaşında,Kombi,Doğalgaz,Batı,Eşyalı Değil,20.000 TL,İzmir / Bergama / Talatpaşa Mah.
+3 + 1,145 m2 / 140 m2,3. Kat,30 Yaşında,Jeotermal Isıtm...,,,Eşyalı Değil,35.000 TL,İzmir / Balçova / Fevzi Çakmak Mah.
+2 + 0,125 m2 / 114 m2,1. Kat,9 Yaşında,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,25.000 TL,İzmir / Buca / Ufuk Mah.
+3 + 1,125 m2 / 120 m2,6. Kat,27 Yaşında,Kombi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı Değil,32.000 TL,İzmir / Bornova / Kazımdirik Mah.
+3 + 1,90 m2 / 85 m2,Giriş Katı,35 Yaşında,Isıtma Yok,Elektrik,,Eşyalı Değil,22.000 TL,İzmir / Balçova / İnciraltı Mah.
+3 + 1,130 m2 / 120 m2,Giriş Katı,31 Yaşında,Kombi,,,Eşyalı Değil,25.000 TL,İzmir / Seferihisar / Hıdırlık Mah.
+2 + 1,80 m2 / 70 m2,2. Kat,4 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu",Eşyalı Değil,23.000 TL,İzmir / Menemen / 9 Eylül Mah.
+3 + 1,110 m2 / 100 m2,1. Kat,5 Yaşında,Isıtma Yok,Elektrik,"Doğu, Batı",Eşyalı Değil,25.000 TL,İzmir / Bornova / İnönü Mah.
+1 + 1,55 m2 / 50 m2,Kot 2,Sıfır Bina,Kombi,Doğalgaz,"Kuzey, Doğu",Eşyalı Değil,15.000 TL,İzmir / Menemen / Uğur Mumcu Mah.
+2 + 1,105 m2 / 100 m2,2. Kat,10 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,22.000 TL,İzmir / Karabağlar / Tahsin Yazıcı Mah.
+3 + 1,160 m2 / 145 m2,9. Kat,30 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,69.000 TL,İzmir / Karşıyaka / Bostanlı Mah.
+2 + 1,90 m2 / 85 m2,1. Kat,30 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,28.000 TL,İzmir / Bornova / Kazımdirik Mah.
+2 + 1,100 m2 / 95 m2,3. Kat,8 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı,35.000 TL,İzmir / Karşıyaka / Nergiz Mah.
+2 + 1,90 m2 / 85 m2,3. Kat,20 Yaşında,Kombi,Doğalgaz,"Kuzey, Batı",Eşyalı Değil,25.000 TL,İzmir / Karşıyaka / Dedebaşı Mah.
+5 + 2,530 m2 / 300 m2,,30 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,160.000 TL,İzmir / Bornova / Erzene Mah.
+2 + 1,90 m2 / 80 m2,Kot 2,3 Yaşında,Kombi,Doğalgaz,,Eşyalı,25.000 TL,İzmir / Çiğli / Esentepe Mah.
+3 + 1,130 m2 / 120 m2,4. Kat,20 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,22.500 TL,İzmir / Buca / Kuruçeşme Mah.
+3 + 1,135 m2 / 125 m2,2. Kat,16 Yaşında,Kombi,,,Eşyalı Değil,20.000 TL,İzmir / Buca / Ufuk Mah.
+2 + 1,120 m2 / 110 m2,En Üst Kat,6 Yaşında,Kombi,,,,25.000 TL,İzmir / Buca / Kuruçeşme Mah.
+3 + 10,200 m2 / 180 m2,Yüksek Giriş,30 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu",Eşyalı Değil,35.000 TL,İzmir / Karşıyaka / Bahçelievler Mah.
+3 + 1,135 m2 / 125 m2,Ara Kat,25 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,30.000 TL,İzmir / Buca / İnkılap Mah.
+2 + 1,95 m2 / 85 m2,3. Kat,1 Yaşında,Kombi,,,Eşyalı Değil,20.000 TL,İzmir / Torbalı / Fevzi Çakmak Mah.
+3 + 1,120 m2 / 110 m2,Yüksek Giriş,15 Yaşında,Kombi,Doğalgaz,,,35.000 TL,İzmir / Balçova / Eğitim Mah.
+2 + 1,85 m2 / 80 m2,,7 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,20.000 TL,İzmir / Buca / Kuruçeşme Mah.
+3 + 1,111 m2 / 110 m2,4. Kat,30 Yaşında,Jeotermal Isıtm...,,,Eşyalı Değil,25.000 TL,İzmir / Balçova / Fevzi Çakmak Mah.
+2 + 1,85 m2 / 80 m2,Yüksek Giriş,30 Yaşında,Jeotermal Isıtm...,,,Eşyalı Değil,25.000 TL,İzmir / Balçova / Fevzi Çakmak Mah.
+1 + 1,90 m2 / 84 m2,4. Kat,34 Yaşında,Merkezi,,,Eşyalı Değil,28.000 TL,İzmir / Karabağlar / Esenyalı Mah.
+2 + 1,85 m2 / 80 m2,1. Kat,Sıfır Bina,Kombi,Doğalgaz,Güney,Eşyalı Değil,18.000 TL,İzmir / Bergama / Ulucamii Mah.
+1 + 1,55 m2 / 50 m2,2. Kat,5 Yaşında,Jeotermal Isıtm...,,,Eşyalı,42.000 TL,İzmir / Balçova / Fevzi Çakmak Mah.
+3 + 1,115 m2 / 110 m2,4. Kat,30 Yaşında,Jeotermal Isıtm...,,,Eşyalı Değil,32.000 TL,İzmir / Balçova / Fevzi Çakmak Mah.
+3 + 1,125 m2 / 114 m2,9. Kat,24 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,20.000 TL,İzmir / Torbalı / Ayrancılar Mah.
+2 + 1,96 m2 / 74 m2,Yüksek Giriş,15 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,35.000 TL,İzmir / Karşıyaka / İnönü Mah.
+2 + 1,115 m2 / 99 m2,2. Kat,8 Yaşında,Belirtilmemiş,Elektrik,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,20.000 TL,İzmir / Buca / Belenbaşı Mah.
+1 + 1,15 m2 / 14 m2,2. Kat,29 Yaşında,Belirtilmemiş,Elektrik,"Güney, Doğu, Batı",Eşyalı,9.500 TL,İzmir / Karabağlar / Günaltay Mah.
+2 + 1,96 m2 / 68 m2,13. Kat,6 Yaşında,Kombi,Doğalgaz,Kuzey,Eşyalı Değil,52.000 TL,İzmir / Bornova / Kazımdirik Mah.
+1 + 1,55 m2 / 50 m2,13. Kat,11 Yaşında,Merkezi (Pay Öl...,Doğalgaz,"Kuzey, Batı",Eşyalı Değil,38.000 TL,İzmir / Karşıyaka / Yalı Mah.
+3 + 1,140 m2 / 130 m2,3. Kat,21 Yaşında,Kombi,,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,34.000 TL,İzmir / Buca / Menderes Mah.
+1 + 1,45 m2 / 42 m2,Yüksek Giriş,2 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı,17.000 TL,İzmir / Buca / Laleli Mah.
+4 + 1,220 m2 / 202 m2,,9 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,57.000 TL,İzmir / Menderes / Kasımpaşa Mah.
+1 + 1,55 m2 / 50 m2,1. Kat,5 Yaşında,Kombi,,"Güney, Doğu, Batı",Eşyalı,25.000 TL,İzmir / Menderes / Cüneytbey Mah.
+1 + 1,59 m2 / 47 m2,5. Kat,1 Yaşında,Merkezi (Pay Öl...,,"Güney, Batı",Eşyalı,42.500 TL,İzmir / Bornova / Kazımdirik Mah.
+2 + 1,79 m2 / 75 m2,2. Kat,35 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",,27.000 TL,İzmir / Bornova / Evka 3 Mah.
+3 + 1,130 m2 / 115 m2,1. Kat,28 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,38.000 TL,İzmir / Karşıyaka / Yalı Mah.
+3 + 1,130 m2 / 120 m2,3. Kat,4 Yaşında,Isıtma Yok,,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,25.000 TL,İzmir / Bayraklı / R. Şevket İnce Mah.
+3 + 1,110 m2 / 95 m2,4. Kat,25 Yaşında,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,27.000 TL,İzmir / Bayraklı / Adalet Mah.
+3 + 1,110 m2 / 98 m2,1. Kat,35 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu",Eşyalı Değil,26.000 TL,İzmir / Bayraklı / Tepekule Mah.
+3 + 1,120 m2 / 110 m2,1. Kat,25 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,41.000 TL,İzmir / Bornova / Erzene Mah.
+3 + 1,135 m2 / 119 m2,2. Kat,43 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,30.000 TL,İzmir / Karşıyaka / Alaybey Mah.
+2 + 1,108 m2 / 98 m2,3. Kat,7 Yaşında,Merkezi (Pay Öl...,Doğalgaz,Batı,Eşyalı Değil,50.000 TL,İzmir / Bornova / Erzene Mah.
+1 + 1,55 m2 / 50 m2,Ara Kat,3 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı,20.000 TL,İzmir / Buca / Kuruçeşme Mah.
+2 + 1,125 m2 / 109 m2,5. Kat,33 Yaşında,Jeotermal Isıtm...,,"Kuzey, Doğu, Batı",,35.000 TL,İzmir / Balçova / Çetin Emeç Mah.
+1 + 1,43 m2 / 38 m2,Ara Kat,Sıfır Bina,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,25.000 TL,İzmir / Selçuk / Zafer Mah.
+3 + 1,140 m2 / 120 m2,5. Kat,40 Yaşında,Merkezi (Pay Öl...,Doğalgaz,"Kuzey, Doğu, Batı",Eşyalı,40.000 TL,İzmir / Konak / Göztepe Mah.
+3 + 1,1.288 m2 / 110 m2,7. Kat,17 Yaşında,Merkezi (Pay Öl...,Doğalgaz,"Kuzey, Doğu",Eşyalı Değil,35.000 TL,İzmir / Karşıyaka / Zübeyde Hanım Mah.
+2 + 1,90 m2 / 80 m2,2. Kat,45 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,23.000 TL,İzmir / Karabağlar / Bahçelievler Mah.
+3 + 1,125 m2 / 110 m2,Yüksek Giriş,10 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu, Batı",Eşyalı Değil,58.000 TL,İzmir / Karşıyaka / Bostanlı Mah.
+1 + 1,60 m2 / 55 m2,3. Kat,3 Yaşında,Kombi,,,Eşyalı Değil,18.000 TL,İzmir / Menemen / İnönü Mah.
+3 + 1,120 m2 / 110 m2,8. Kat,26 Yaşında,Kombi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı,70.000 TL,İzmir / Konak / Alsancak Mah.
+2 + 1,90 m2 / 75 m2,Bahçe Katı,10 Yaşında,Klima,,,Eşyalı,30.000 TL,İzmir / Menderes / Gümüldür İnönü Mah.
+3 + 1,120 m2 / 102 m2,3. Kat,Sıfır Bina,Kombi,Doğalgaz,Batı,Eşyalı Değil,55.000 TL,İzmir / Seferihisar / Camikebir Mah.
+3 + 1,165 m2 / 150 m2,5. Kat,40 Yaşında,Merkezi,Doğalgaz,,Eşyalı Değil,60.000 TL,İzmir / Konak / Alsancak Mah.
+3 + 1,100 m2 / 90 m2,4. Kat,35 Yaşında,Jeotermal Isıtm...,Elektrik,"Kuzey, Güney, Doğu",Eşyalı Değil,32.000 TL,İzmir / Balçova / Onur Mah.
+1 + 1,55 m2 / 50 m2,2. Kat,8 Yaşında,Klima,Elektrik,"Kuzey, Güney",Eşyalı,26.000 TL,İzmir / Bornova / Kızılay Mah.
+2 + 1,100 m2 / 80 m2,Yüksek Giriş,6 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,25.000 TL,İzmir / Karşıyaka / Fikri Altay Mah.
+3 + 1,139 m2 / 129 m2,En Üst Kat,20 Yaşında,Kombi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı Değil,30.000 TL,İzmir / Menderes / Kemalpaşa Mah.
+3 + 1,140 m2 / 120 m2,4. Kat,30 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu",Eşyalı,37.500 TL,İzmir / Karşıyaka / Örnekköy Mah.
+1 + 1,70 m2 / 60 m2,3. Kat,17 Yaşında,Kombi,Doğalgaz,"Kuzey, Batı",Eşyalı,28.000 TL,İzmir / Karşıyaka / Dedebaşı Mah.
+1 + 1,55 m2 / 45 m2,Bahçe Katı,7 Yaşında,Klima,Elektrik,,Eşyalı,27.500 TL,İzmir / Urla / Gülbahçe Mah.
+1 + 1,55 m2 / 50 m2,2. Kat,Sıfır Bina,Yerden Isıtma,,,,22.000 TL,İzmir / Buca / Menderes Mah.
+3 + 1,130 m2 / 125 m2,2. Kat,4 Yaşında,Kombi,,,Eşyalı Değil,30.000 TL,İzmir / Buca / Laleli Mah.
+2 + 1,136 m2 / 117 m2,7. Kat,10 Yaşında,Merkezi (Pay Öl...,Doğalgaz,Kuzey,Eşyalı Değil,48.000 TL,İzmir / Bornova / Yeşilova Mah.
+1 + 1,85 m2 / 75 m2,Giriş Katı,2 Yaşında,Klima,Elektrik,Doğu,Eşyalı,25.000 TL,İzmir / Konak / Kahramanlar Mah.
+2 + 1,90 m2 / 80 m2,4. Kat,25 Yaşında,Isıtma Yok,Elektrik,"Kuzey, Güney",Eşyalı Değil,20.000 TL,İzmir / Karşıyaka / Tersane Mah.
+3 + 1,110 m2 / 100 m2,2. Kat,35 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu, Batı",Eşyalı Değil,33.500 TL,İzmir / Karabağlar / Üçkuyular Mah.
+3 + 1,200 m2 / 145 m2,,16 Yaşında,Klima,Elektrik,"Doğu, Batı",Eşyalı,55.000 TL,İzmir / Çeşme / Alaçatı Mah.
+2 + 1,80 m2 / 75 m2,2. Kat,4 Yaşında,Klima,,"Kuzey, Güney, Doğu, Batı",Eşyalı,27.000 TL,İzmir / Buca / Adatepe Mah.
+1 + 1,89 m2 / 57 m2,Ara Kat,1 Yaşında,Kombi,Doğalgaz,Batı,Eşyalı Değil,38.000 TL,İzmir / Konak / Umurbey Mah.
+2 + 1,100 m2 / 85 m2,1. Kat,8 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,22.000 TL,İzmir / Çiğli / Maltepe Mah.
+2 + 1,75 m2 / 63 m2,3. Kat,1 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,19.000 TL,İzmir / Buca / Hürriyet Mah.
+3 + 1,158 m2 / 119 m2,3. Kat,29 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,26.000 TL,İzmir / Karabağlar / Bahçelievler Mah.
+3 + 1,120 m2 / 100 m2,6. Kat,30 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu",Eşyalı Değil,38.000 TL,İzmir / Bornova / Evka 3 Mah.
+1 + 1,55 m2 / 50 m2,Ara Kat,3 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı,21.000 TL,İzmir / Buca / Atatürk Mah.
+2 + 1,90 m2 / 78 m2,3. Kat,Sıfır Bina,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,37.000 TL,İzmir / Karşıyaka / Yalı Mah.
+1 + 1,70 m2 / 68 m2,4. Kat,12 Yaşında,Merkezi (Pay Öl...,Doğalgaz,Güney,Eşyalı Değil,26.000 TL,İzmir / Bayraklı / Mansuroğlu Mah.
+3 + 1,125 m2 / 115 m2,Ara Kat,29 Yaşında,Kombi,Doğalgaz,"Güney, Batı",Eşyalı Değil,23.000 TL,İzmir / Buca / Efeler Mah.
+3 + 1,120 m2 / 115 m2,6. Kat,30 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,28.000 TL,İzmir / Bayraklı / Osmangazi Mah.
+3 + 1,140 m2 / 130 m2,1. Kat,33 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu",Eşyalı,47.000 TL,İzmir / Konak / Çankaya Mah.
+2 + 1,100 m2 / 89 m2,1. Kat,10 Yaşında,Kombi,Doğalgaz,,Eşyalı,40.000 TL,İzmir / Bornova / Erzene Mah.
+3 + 1,120 m2 / 110 m2,3. Kat,30 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı,32.000 TL,İzmir / Karabağlar / Fahrettin Altay Mah.
+3 + 1,105 m2 / 91 m2,6. Kat,34 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",,35.000 TL,İzmir / Bornova / Kazımdirik Mah.
+3 + 1,145 m2 / 135 m2,Giriş Katı,20 Yaşında,Klima,Elektrik,"Kuzey, Güney, Doğu, Batı",Eşyalı,35.000 TL,İzmir / Bornova / Erzene Mah.
+3 + 1,150 m2 / 130 m2,6. Kat,11 Yaşında,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,35.000 TL,İzmir / Menemen / 9 Eylül Mah.
+2 + 10,80 m2 / 70 m2,Yüksek Giriş,5 Yaşında,Kombi,Doğalgaz,Kuzey,Eşyalı,25.000 TL,İzmir / Buca / Kozağaç Mah.
+3 + 1,130 m2 / 120 m2,Ara Kat,11 Yaşında,Kombi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı,18.000 TL,İzmir / Ödemiş / Süleyman Demirel Mah.
+3 + 1,120 m2 / 110 m2,Ara Kat,50 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu",Eşyalı Değil,30.000 TL,İzmir / Karşıyaka / Bahriye Üçok Mah.
+2 + 1,100 m2 / 90 m2,1. Kat,18 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,18.250 TL,İzmir / Bayraklı / Postacılar Mah.
+2 + 1,60 m2 / 55 m2,Ara Kat,3 Yaşında,Kombi,Doğalgaz,Doğu,,24.500 TL,İzmir / Çiğli / Ahmet Efendi Mah.
+2 + 1,87 m2 / 81 m2,3. Kat,22 Yaşında,Kombi,Doğalgaz,"Güney, Batı",Eşyalı Değil,23.000 TL,İzmir / Bayraklı / Tepekule Mah.
+1 + 1,65 m2 / 55 m2,Yüksek Giriş,10 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,22.000 TL,İzmir / Çiğli / Yeni Mahalle Mah.
+2 + 1,110 m2 / 90 m2,3. Kat,4 Yaşında,Merkezi,Doğalgaz,Doğu,Eşyalı Değil,55.000 TL,İzmir / Çiğli / Ataşehir Mah.
+1 + 1,50 m2 / 45 m2,Yüksek Giriş,16 Yaşında,Klima,Elektrik,"Güney, Batı",Eşyalı,23.500 TL,İzmir / Balçova / Eğitim Mah.
+3 + 1,140 m2 / 120 m2,10. Kat,18 Yaşında,Kombi,Doğalgaz,,Eşyalı,28.000 TL,İzmir / Buca / Adatepe Mah.
+3 + 1,130 m2 / 108 m2,2. Kat,30 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı,49.000 TL,İzmir / Bornova / Kazımdirik Mah.
+2 + 1,100 m2 / 90 m2,2. Kat,25 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı,25.000 TL,İzmir / Karşıyaka / Tersane Mah.
+2 + 1,110 m2 / 100 m2,1. Kat,16 Yaşında,Kombi,,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,27.000 TL,İzmir / Buca / Menderes Mah.
+2 + 1,95 m2 / 80 m2,2. Kat,Sıfır Bina,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,35.000 TL,İzmir / Karabağlar / Doğanay Mah.
+2 + 1,100 m2 / 90 m2,Yüksek Giriş,35 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,25.000 TL,İzmir / Karabağlar / Fahrettin Altay Mah.
+2 + 1,90 m2 / 80 m2,Bahçe Katı,5 Yaşında,Kombi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı Değil,27.000 TL,İzmir / Bornova / Kızılay Mah.
+2 + 1,125 m2 / 110 m2,9. Kat,2 Yaşında,Merkezi (Pay Öl...,Doğalgaz,Batı,Eşyalı Değil,80.000 TL,İzmir / Konak / Halkapınar Mah.
+3 + 1,160 m2 / 145 m2,2. Kat,15 Yaşında,Isıtma Yok,Elektrik,"Kuzey, Güney",Eşyalı,40.000 TL,İzmir / Çeşme / Alaçatı Mah.
+1 + 1,55 m2 / 50 m2,5. Kat,1 Yaşında,Klima,Elektrik,Kuzey,Eşyalı,30.000 TL,İzmir / Konak / Mimar Sinan Mah.
+2 + 1,90 m2 / 80 m2,Yüksek Giriş,1 Yaşında,Kombi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı Değil,26.000 TL,İzmir / Karşıyaka / İmbatlı Mah.
+3 + 1,110 m2 / 98 m2,6. Kat,43 Yaşında,Kombi,Doğalgaz,Batı,Eşyalı Değil,25.000 TL,İzmir / Bayraklı / Mansuroğlu Mah.
+1 + 1,45 m2 / 40 m2,3. Kat,8 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı,25.000 TL,İzmir / Çiğli / Balatçık Mah.
+2 + 1,85 m2 / 75 m2,7. Kat,35 Yaşında,Merkezi,Doğalgaz,Batı,Eşyalı Değil,22.000 TL,İzmir / Bornova / Erzene Mah.
+2 + 1,90 m2 / 85 m2,3. Kat,5 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu",Eşyalı Değil,35.000 TL,İzmir / Bornova / Ergene Mah.
+2 + 1,80 m2 / 75 m2,3. Kat,1 Yaşında,Kombi,,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,24.500 TL,İzmir / Buca / Yaylacık Mah.
+2 + 1,95 m2 / 75 m2,2. Kat,27 Yaşında,Kombi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı Değil,20.000 TL,İzmir / Karabağlar / Bahar Mah.
+1 + 1,56 m2 / 47 m2,6. Kat,Sıfır Bina,Merkezi (Pay Öl...,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,16.500 TL,İzmir / Torbalı / Türkmenköy Mah.
+3 + 11,130 m2 / 120 m2,Kot 1,20 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,26.500 TL,İzmir / Menemen / Mermerli Mah.
+2 + 1,75 m2 / 65 m2,3. Kat,1 Yaşında,Klima,,"Kuzey, Güney, Batı",Eşyalı Değil,30.000 TL,İzmir / Foça / Fevzi Çakmak Mah.
+5 + 1,300 m2 / 250 m2,Bahçe Katı,1 Yaşında,Kombi,,"Kuzey, Güney, Doğu, Batı",Eşyalı,105.000 TL,İzmir / Urla / Güvendik Mah.
+3 + 1,140 m2 / 125 m2,3. Kat,26 Yaşında,Kombi,,"Güney, Doğu",Eşyalı Değil,38.000 TL,İzmir / Karşıyaka / Yalı Mah.
+2 + 1,80 m2 / 75 m2,5. Kat,40 Yaşında,Klima,Elektrik,,Eşyalı Değil,35.000 TL,İzmir / Konak / Alsancak Mah.
+2 + 1,110 m2 / 100 m2,1. Kat,35 Yaşında,Klima,Elektrik,"Doğu, Batı",Eşyalı,25.000 TL,İzmir / Konak / Murat Reis Mah.
+2 + 1,110 m2 / 100 m2,4. Kat,23 Yaşında,Klima,Elektrik,"Güney, Doğu, Batı",Eşyalı Değil,16.850 TL,İzmir / Buca / Yenigün Mah.
+2 + 1,55 m2 / 50 m2,Bahçe Katı,2 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu",,22.000 TL,İzmir / Menderes / Kemalpaşa Mah.
+3 + 1,118 m2 / 100 m2,3. Kat,40 Yaşında,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,30.000 TL,İzmir / Karşıyaka / Bostanlı Mah.
+2 + 1,95 m2 / 90 m2,2. Kat,30 Yaşında,Klima,Elektrik,"Doğu, Batı",Eşyalı Değil,17.000 TL,İzmir / Bayraklı / Adalet Mah.
+4 + 1,230 m2 / 200 m2,3. Kat,24 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu, Batı",Eşyalı Değil,57.000 TL,İzmir / Karabağlar / Esenyalı Mah.
+1 + 1,50 m2 / 45 m2,1. Kat,10 Yaşında,Kombi,Doğalgaz,"Güney, Batı",Eşyalı,16.500 TL,İzmir / Menemen / Gazi Mustafa Kemal Mah.
+2 + 1,55 m2 / 50 m2,2. Kat,12 Yaşında,Kat Kaloriferi,Doğalgaz,,Eşyalı,24.000 TL,İzmir / Buca / Kuruçeşme Mah.
+1 + 1,54 m2 / 52 m2,2. Kat,4 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı,32.000 TL,İzmir / Bornova / Ergene Mah.
+2 + 1,75 m2 / 65 m2,Bahçe Katı,1 Yaşında,Kombi,,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,19.250 TL,İzmir / Buca / Ufuk Mah.
+2 + 1,80 m2 / 70 m2,Yüksek Giriş,7 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,22.000 TL,İzmir / Buca / Efeler Mah.
+3 + 1,160 m2 / 149 m2,2. Kat,19 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu",Eşyalı Değil,38.000 TL,İzmir / Bornova / Erzene Mah.
+3 + 1,130 m2 / 115 m2,3. Kat,31 Yaşında,Kombi,,"Doğu, Batı",Eşyalı Değil,27.500 TL,İzmir / Karşıyaka / Bahriye Üçok Mah.
+2 + 1,95 m2 / 85 m2,3. Kat,1 Yaşında,Kombi,,Güney,Eşyalı Değil,25.000 TL,İzmir / Menderes / Cüneytbey Mah.
+3 + 1,150 m2 / 140 m2,3. Kat,10 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,30.000 TL,İzmir / Karabağlar / Çalıkuşu Mah.
+2 + 1,80 m2 / 75 m2,1. Kat,3 Yaşında,Yerden Isıtma,Doğalgaz,,,18.000 TL,İzmir / Buca / Kozağaç Mah.
+1 + 1,50 m2 / 40 m2,Yüksek Giriş,Sıfır Bina,Kombi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı Değil,20.000 TL,İzmir / Karabağlar / Bahar Mah.
+3 + 1,145 m2 / 135 m2,Ara Kat,25 Yaşında,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,40.000 TL,İzmir / Buca / Akıncılar Mah.
+1 + 1,50 m2 / 35 m2,Yüksek Giriş,1 Yaşında,Klima,Elektrik,"Kuzey, Güney",Eşyalı Değil,28.000 TL,İzmir / Balçova / Fevzi Çakmak Mah.
+2 + 1,128 m2 / 84 m2,4. Kat,1 Yaşında,Merkezi (Pay Öl...,,Doğu,Eşyalı Değil,39.500 TL,İzmir / Gaziemir / Binbaşı Reşatbey Mah.
+3 + 1,84 m2 / 71 m2,Ara Kat,4 Yaşında,Merkezi,Doğalgaz,Güney,Eşyalı Değil,52.500 TL,İzmir / Çiğli / Ataşehir Mah.
+1 + 1,60 m2 / 45 m2,15. Kat,11 Yaşında,Merkezi (Pay Öl...,,Batı,Eşyalı,39.000 TL,İzmir / Karşıyaka / Yalı Mah.
+2 + 1,75 m2 / 70 m2,5. Kat,30 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı,22.000 TL,İzmir / Buca / Gaziler Mah.
+1 + 1,50 m2 / 40 m2,7. Kat,10 Yaşında,Merkezi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı Değil,20.000 TL,İzmir / Bornova / Mevlana Mah.
+2 + 1,100 m2 / 95 m2,Giriş Katı,20 Yaşında,Klima,Elektrik,Güney,Eşyalı,17.000 TL,İzmir / Bornova / İnönü Mah.
+1 + 0,50 m2 / 43 m2,Ara Kat,5 Yaşında,Kombi,Doğalgaz,"Güney, Batı",Eşyalı,20.000 TL,İzmir / Buca / Kozağaç Mah.
+2 + 0,110 m2 / 97 m2,2. Kat,1 Yaşında,Kombi,Doğalgaz,"Kuzey, Batı",,25.000 TL,İzmir / Bergama / Gaziosmanpaşa Mah.
+3 + 0,145 m2 / 140 m2,En Üst Kat,7 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,26.500 TL,İzmir / Torbalı / Yemişlik Mah.
+3 + 1,115 m2 / 100 m2,2. Kat,20 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,35.500 TL,İzmir / Karşıyaka / Yalı Mah.
+3 + 1,160 m2 / 145 m2,3. Kat,16 Yaşında,Kombi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı Değil,43.500 TL,İzmir / Çiğli / Çağdaş Mah.
+3 + 1,100 m2 / 90 m2,4. Kat,16 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı,22.000 TL,İzmir / Bornova / Atatürk Mah.
+2 + 1,90 m2 / 80 m2,1. Kat,7 Yaşında,Klima,Elektrik,Güney,Eşyalı,22.000 TL,İzmir / Dikili / Salimbey Mah.
+2 + 1,85 m2 / 80 m2,Yüksek Giriş,12 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,27.000 TL,İzmir / Karşıyaka / Şemikler Mah.
+3 + 1,138 m2 / 130 m2,Çatı Katı,30 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,25.000 TL,İzmir / Konak / Altıntaş Mah.
+2 + 1,99 m2 / 90 m2,Yüksek Giriş,26 Yaşında,Kombi,Doğalgaz,"Güney, Batı",Eşyalı Değil,27.500 TL,İzmir / Bornova / İnönü Mah.
+2 + 1,90 m2 / 70 m2,Bahçe Katı,12 Yaşında,Klima,Elektrik,"Kuzey, Güney, Doğu",Eşyalı,25.000 TL,İzmir / Urla / Gülbahçe Mah.
+1 + 1,65 m2 / 55 m2,10. Kat,15 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,14.000 TL,İzmir / Torbalı / Bahçelievler Mah.
+3 + 1,140 m2 / 125 m2,5. Kat,25 Yaşında,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,43.000 TL,İzmir / Karşıyaka / Dedebaşı Mah.
+3 + 1,110 m2 / 100 m2,2. Kat,21 Yaşında,Kombi,Doğalgaz,"Güney, Batı",Eşyalı Değil,29.000 TL,İzmir / Çiğli / Yeni Mahalle Mah.
+2 + 1,105 m2 / 100 m2,1. Kat,Sıfır Bina,Isıtma Yok,,,Eşyalı Değil,18.000 TL,İzmir / Çiğli / Güzeltepe Mah.
+2 + 1,85 m2 / 80 m2,3. Kat,25 Yaşında,Kombi,Elektrik,Güney,Eşyalı Değil,17.000 TL,İzmir / Bornova / Evka 4 Mah.
+1 + 1,54 m2 / 47 m2,Ara Kat,Sıfır Bina,Yerden Isıtma,Doğalgaz,"Güney, Batı",Eşyalı,16.500 TL,İzmir / Buca / Atatürk Mah.
+3 + 1,150 m2 / 135 m2,Yüksek Giriş,20 Yaşında,Merkezi (Pay Öl...,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,29.000 TL,İzmir / Buca / Fırat Mah.
+1 + 1,60 m2 / 50 m2,5. Kat,9 Yaşında,Kombi,Doğalgaz,Kuzey,Eşyalı Değil,25.000 TL,İzmir / Karşıyaka / Fikri Altay Mah.
+3 + 1,150 m2 / 140 m2,3. Kat,35 Yaşında,Merkezi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı Değil,40.000 TL,İzmir / Karabağlar / Fahrettin Altay Mah.
+1 + 1,50 m2 / 45 m2,1. Kat,Sıfır Bina,Klima,Elektrik,Güney,Eşyalı Değil,19.000 TL,İzmir / Çiğli / Balatçık Mah.
+3 + 1,110 m2 / 100 m2,1. Kat,Sıfır Bina,Kombi,Doğalgaz,,Eşyalı Değil,27.000 TL,İzmir / Buca / Çaldıran Mah.
+3 + 1,154 m2 / 137 m2,2. Kat,12 Yaşında,Merkezi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,32.000 TL,İzmir / Çiğli / Küçük Çiğli Mah.
+1 + 1,69 m2 / 45 m2,8. Kat,1 Yaşında,Merkezi (Pay Öl...,,"Doğu, Batı",Eşyalı,45.000 TL,İzmir / Bornova / Kazımdirik Mah.
+3 + 1,149 m2 / 137 m2,3. Kat,19 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,30.000 TL,İzmir / Bornova / İnönü Mah.
+2 + 1,94 m2 / 82 m2,1. Kat,33 Yaşında,Isıtma Yok,Elektrik,Doğu,Eşyalı Değil,23.000 TL,İzmir / Konak / Kahramanlar Mah.
+1 + 0,45 m2 / 40 m2,2. Kat,25 Yaşında,Soba,Elektrik,Batı,Eşyalı Değil,15.000 TL,İzmir / Bayraklı / Adalet Mah.
+3 + 1,142 m2 / 130 m2,6. Kat,14 Yaşında,Kombi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı Değil,52.000 TL,İzmir / Karabağlar / Basın Sitesi Mah.
+2 + 1,100 m2 / 80 m2,,20 Yaşında,Soba,Kömür-Odun,"Güney, Doğu",Eşyalı Değil,25.000 TL,İzmir / Urla / İçmeler Mah.
+3 + 1,130 m2 / 120 m2,Zemin,30 Yaşında,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,16.000 TL,İzmir / Ödemiş / Anafartalar Mah.
+2 + 1,85 m2 / 80 m2,6. Kat,3 Yaşında,Kombi,Doğalgaz,Doğu,Eşyalı Değil,19.000 TL,İzmir / Menemen / Uğur Mumcu Mah.
+2 + 1,85 m2 / 70 m2,1. Kat,3 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,22.000 TL,İzmir / Çiğli / Yeni Mahalle Mah.
+3 + 1,120 m2 / 110 m2,1. Kat,35 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı,35.000 TL,İzmir / Karabağlar / Üçkuyular Mah.
+1 + 1,79 m2 / 55 m2,8. Kat,1 Yaşında,Merkezi (Pay Öl...,,"Güney, Batı",Eşyalı,58.000 TL,İzmir / Bayraklı / Adalet Mah.
+1 + 1,60 m2 / 50 m2,Ara Kat,Sıfır Bina,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,25.000 TL,İzmir / Buca / İnkılap Mah.
+2 + 1,95 m2 / 90 m2,3. Kat,29 Yaşında,Isıtma Yok,Elektrik,Güney,Eşyalı,25.000 TL,İzmir / Bornova / Kazımdirik Mah.
+3 + 1,125 m2 / 110 m2,3. Kat,30 Yaşında,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı,45.000 TL,İzmir / Karabağlar / Üçkuyular Mah.
+2 + 0,70 m2 / 65 m2,Giriş Katı,Sıfır Bina,Belirtilmemiş,,,,19.000 TL,İzmir / Buca / Dumlupınar Mah.
+3 + 1,155 m2 / 145 m2,2. Kat,Sıfır Bina,Yerden Isıtma,,,,30.000 TL,İzmir / Torbalı / Torbalı Mah.
+3 + 1,125 m2 / 120 m2,1. Kat,35 Yaşında,Kombi,,,Eşyalı Değil,35.000 TL,İzmir / Konak / Piri Reis Mah.
+2 + 1,90 m2 / 80 m2,Yüksek Giriş,35 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,20.000 TL,İzmir / Konak / Murat Reis Mah.
+2 + 1,75 m2 / 69 m2,8. Kat,3 Yaşında,Kombi,,Güney,Eşyalı Değil,17.500 TL,İzmir / Menemen / İncirli Pınar Mah.
+1 + 1,45 m2 / 40 m2,2. Kat,1 Yaşında,Klima,,,Eşyalı,20.000 TL,İzmir / Çiğli / Balatçık Mah.
+3 + 1,184 m2 / 145 m2,2. Kat,21 Yaşında,Jeotermal Isıtm...,,"Doğu, Batı",Eşyalı Değil,40.000 TL,İzmir / Balçova / Korutürk Mah.
+3 + 1,85 m2 / 75 m2,3. Kat,40 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,35.000 TL,İzmir / Konak / Barbaros Mah.
+4 + 1,140 m2 / 130 m2,,13 Yaşında,Klima,Elektrik,"Kuzey, Güney, Doğu, Batı",Eşyalı,1.500.000 TL,İzmir / Çeşme / Alaçatı Mah.
+2 + 0,120 m2 / 113 m2,Yüksek Giriş,25 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,25.000 TL,İzmir / Buca / Yiğitler Mah.
+2 + 1,100 m2 / 90 m2,2. Kat,11 Yaşında,Kombi,,"Kuzey, Güney",Eşyalı Değil,22.000 TL,İzmir / Karabağlar / Tahsin Yazıcı Mah.
+2 + 1,85 m2 / 80 m2,Giriş Katı,1 Yaşında,Klima,Elektrik,"Güney, Batı",Eşyalı,37.000 TL,İzmir / Çeşme / 16 Eylül Mah.
+2 + 1,110 m2 / 90 m2,1. Kat,26 Yaşında,Kombi,,,Eşyalı Değil,28.000 TL,İzmir / Karşıyaka / Alaybey Mah.
+2 + 1,100 m2 / 95 m2,Ara Kat,20 Yaşında,Kombi,Doğalgaz,"Güney, Batı",Eşyalı Değil,24.000 TL,İzmir / Bayraklı / Tepekule Mah.
+2 + 1,70 m2 / 55 m2,1. Kat,30 Yaşında,Klima,Elektrik,"Güney, Doğu",Eşyalı,27.000 TL,İzmir / Konak / Kılıç Reis Mah.
+2 + 1,100 m2 / 90 m2,3. Kat,40 Yaşında,Soba,Kömür-Odun,"Kuzey, Güney, Doğu",Eşyalı Değil,35.000 TL,İzmir / Foça / Atatürk Mah.
+2 + 1,90 m2 / 75 m2,1. Kat,39 Yaşında,Kombi,Doğalgaz,"Güney, Batı",Eşyalı Değil,31.000 TL,İzmir / Karabağlar / Esenyalı Mah.
+1 + 1,80 m2 / 60 m2,9. Kat,20 Yaşında,Isıtma Yok,Elektrik,,Eşyalı,20.000 TL,İzmir / Karabağlar / Yaşar Kemal Mah.
+3 + 1,139 m2 / 127 m2,9. Kat,17 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu",Eşyalı Değil,37.000 TL,İzmir / Karşıyaka / Örnekköy Mah.
+1 + 1,80 m2 / 70 m2,Ara Kat,45 Yaşında,Isıtma Yok,Elektrik,"Kuzey, Batı",Eşyalı Değil,20.000 TL,İzmir / Karşıyaka / Bahçelievler Mah.
+1 + 1,45 m2 / 38 m2,2. Kat,7 Yaşında,Kombi,Doğalgaz,Doğu,Eşyalı,18.000 TL,İzmir / Buca / Kuruçeşme Mah.
+2 + 1,90 m2 / 80 m2,1. Kat,21 Yaşında,Isıtma Yok,Elektrik,"Kuzey, Güney",Eşyalı Değil,15.000 TL,İzmir / Karşıyaka / Zübeyde Hanım Mah.
+3 + 1,130 m2 / 110 m2,1. Kat,10 Yaşında,Kombi,Doğalgaz,"Güney, Batı",Eşyalı Değil,34.000 TL,İzmir / Kemalpaşa / Mehmet Akif Ersoy Mah.
+1 + 1,50 m2 / 40 m2,3. Kat,5 Yaşında,Kombi,Doğalgaz,Kuzey,Eşyalı Değil,15.000 TL,İzmir / Buca / Menderes Mah.
+2 + 1,85 m2 / 80 m2,3. Kat,30 Yaşında,Jeotermal Isıtm...,,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,24.500 TL,İzmir / Balçova / Teleferik Mah.
+4 + 1,185 m2 / 180 m2,5. Kat,40 Yaşında,Kombi,,,Eşyalı Değil,65.000 TL,İzmir / Konak / Göztepe Mah.
+2 + 1,100 m2 / 90 m2,2. Kat,11 Yaşında,Kombi,,"Kuzey, Doğu",Eşyalı Değil,30.000 TL,İzmir / Gaziemir / Gazi Mah.
+2 + 1,120 m2 / 110 m2,Ara Kat,25 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,23.000 TL,İzmir / Menemen / Kasımpaşa Mah.
+2 + 1,75 m2 / 60 m2,Ara Kat,5 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,30.000 TL,İzmir / Karşıyaka / Dedebaşı Mah.
+3 + 1,120 m2 / 110 m2,4. Kat,30 Yaşında,Klima,Elektrik,Güney,Eşyalı Değil,17.000 TL,İzmir / Bornova / Meriç Mah.
+3 + 1,140 m2 / 130 m2,2. Kat,30 Yaşında,Isıtma Yok,Doğalgaz,,Eşyalı Değil,22.000 TL,İzmir / Çiğli / Küçük Çiğli Mah.
+1 + 1,75 m2 / 40 m2,Yüksek Giriş,Sıfır Bina,Kombi,Doğalgaz,Güney,Eşyalı Değil,13.500 TL,İzmir / Menemen / Gazi Mustafa Kemal Mah.
+3 + 1,150 m2 / 140 m2,5. Kat,31 Yaşında,Kombi,,"Güney, Doğu",,45.000 TL,İzmir / Karşıyaka / Alaybey Mah.
+2 + 1,110 m2 / 100 m2,1. Kat,29 Yaşında,Klima,Elektrik,,,16.750 TL,İzmir / Bayraklı / R. Şevket İnce Mah.
+5 + 1,250 m2 / 180 m2,En Üst Kat,4 Yaşında,Kombi,,"Güney, Doğu",Eşyalı Değil,22.500 TL,İzmir / Ödemiş / Mimar Sinan Mah.
+2 + 1,70 m2 / 65 m2,3. Kat,35 Yaşında,Klima,Elektrik,"Kuzey, Doğu, Batı",Eşyalı Değil,21.000 TL,İzmir / Karşıyaka / Tuna Mah.
+4 + 1,130 m2 / 120 m2,3. Kat,35 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,25.000 TL,İzmir / Karşıyaka / Tersane Mah.
+2 + 1,135 m2 / 125 m2,2. Kat,30 Yaşında,Kombi,Elektrik,"Güney, Doğu",Eşyalı,35.000 TL,İzmir / Bayraklı / Manavkuyu Mah.
+1 + 1,50 m2 / 45 m2,Zemin,10 Yaşında,Klima,Elektrik,,Eşyalı,15.000 TL,İzmir / Buca / Kuruçeşme Mah.
+3 + 1,150 m2 / 110 m2,2. Kat,Sıfır Bina,Kombi,,,Eşyalı Değil,72.500 TL,İzmir / Urla / Güvendik Mah.
+2 + 1,100 m2 / 90 m2,2. Kat,15 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,30.000 TL,İzmir / Buca / Vali Rahmi Bey Mah.
+6 + 1,300 m2 / 250 m2,Bahçe Katı,21 Yaşında,Kombi,,"Kuzey, Güney, Doğu, Batı",Eşyalı,100.000 TL,İzmir / Urla / Kalabak Mah.
+1 + 1,63 m2 / 49 m2,Ara Kat,3 Yaşında,Kombi,Doğalgaz,Doğu,,17.500 TL,İzmir / Menemen / 9 Eylül Mah.
+3 + 1,140 m2 / 120 m2,Zemin,4 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,38.000 TL,İzmir / Menderes / Altıntepe Mah.
+41 + 1,12 m2 / 11 m2,Yüksek Giriş,28 Yaşında,Klima,Elektrik,"Kuzey, Güney, Batı",Eşyalı Değil,20.000 TL,İzmir / Torbalı / Ertuğrul Mah.
+2 + 1,70 m2 / 60 m2,3. Kat,23 Yaşında,Klima,Elektrik,"Güney, Doğu, Batı",Eşyalı Değil,29.000 TL,İzmir / Foça / Atatürk Mah.
+3 + 1,130 m2 / 120 m2,Yüksek Giriş,35 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı,33.000 TL,İzmir / Karabağlar / Tahsin Yazıcı Mah.
+3 + 1,110 m2 / 100 m2,Zemin,29 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,20.000 TL,İzmir / Karabağlar / Doğanay Mah.
+2 + 1,90 m2 / 80 m2,En Üst Kat,3 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,20.000 TL,İzmir / Torbalı / Tepeköy Mah.
+3 + 1,95 m2 / 83 m2,Zemin,Sıfır Bina,Kombi,Doğalgaz,,Eşyalı Değil,25.000 TL,İzmir / Tire / Fatih Mah.
+3 + 1,120 m2 / 100 m2,Ara Kat,30 Yaşında,Jeotermal Isıtm...,,,,35.000 TL,İzmir / Balçova / Fevzi Çakmak Mah.
+3 + 1,135 m2 / 130 m2,Yüksek Giriş,Sıfır Bina,Yerden Isıtma,,"Kuzey, Güney",Eşyalı Değil,25.000 TL,İzmir / Torbalı / Torbalı Mah.
+3 + 1,115 m2 / 110 m2,8. Kat,28 Yaşında,Kombi,Doğalgaz,"Güney, Batı",Eşyalı Değil,35.000 TL,İzmir / Konak / Güneşli Mah.
+1 + 0,75 m2 / 65 m2,Yüksek Giriş,8 Yaşında,Klima,,"Doğu, Batı",Eşyalı,23.000 TL,İzmir / Çiğli / Yeni Mahalle Mah.
+2 + 1,85 m2 / 78 m2,2. Kat,11 Yaşında,Kombi,,"Güney, Batı",Eşyalı,42.000 TL,İzmir / Bornova / Kazımdirik Mah.
+3 + 1,150 m2 / 140 m2,Bahçe Katı,5 Yaşında,Klima,,"Güney, Batı",Eşyalı,200.000 TL,İzmir / Çeşme / Şifne Mah.
+1 + 1,55 m2 / 45 m2,1. Kat,Sıfır Bina,VRV,,,Eşyalı,32.000 TL,İzmir / Buca / Çamlıkule Mah.
+3 + 1,135 m2 / 118 m2,3. Kat,8 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu",Eşyalı Değil,32.000 TL,İzmir / Buca / Yaylacık Mah.
+3 + 1,171 m2 / 135 m2,Kot 3,19 Yaşında,Kombi,Doğalgaz,Doğu,Eşyalı Değil,50.000 TL,İzmir / Balçova / Çetin Emeç Mah.
+4 + 1,180 m2 / 150 m2,,1 Yaşında,Belirtilmemiş,Elektrik,"Kuzey, Güney, Batı",Eşyalı Değil,40.000 TL,İzmir / Menderes / Çukuraltı Mah.
+3 + 1,160 m2 / 150 m2,Ara Kat,20 Yaşında,Kombi,,,,35.000 TL,İzmir / Bayraklı / Fuat Edip Baksı Mah.
+1 + 1,50 m2 / 45 m2,3. Kat,8 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,18.000 TL,İzmir / Buca / Kozağaç Mah.
+2 + 1,150 m2 / 90 m2,4. Kat,27 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı,32.000 TL,İzmir / Karşıyaka / Bostanlı Mah.
+1 + 1,65 m2 / 55 m2,Ara Kat,5 Yaşında,Klima,Elektrik,"Güney, Batı",Eşyalı,23.500 TL,İzmir / Buca / Yaylacık Mah.
+1 + 1,55 m2 / 50 m2,Zemin,4 Yaşında,Klima,Elektrik,,Eşyalı,30.000 TL,İzmir / Çeşme / İsmet İnönü Mah.
+3 + 1,105 m2 / 75 m2,Bahçe Katı,11 Yaşında,Isıtma Yok,,"Kuzey, Güney, Doğu, Batı",Eşyalı,30.000 TL,İzmir / Dikili / Cumhuriyet Mah.
+1 + 1,75 m2 / 55 m2,Bahçe Katı,5 Yaşında,Merkezi (Pay Öl...,,"Kuzey, Güney, Doğu, Batı",Eşyalı,30.000 TL,İzmir / Torbalı / Yedi Eylül Mah.
+2 + 1,135 m2 / 125 m2,En Üst Kat,35 Yaşında,Kombi,Doğalgaz,Doğu,Eşyalı Değil,25.000 TL,İzmir / Buca / Atatürk Mah.
+3 + 0,137 m2 / 124 m2,2. Kat,24 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,36.000 TL,İzmir / Karşıyaka / Bostanlı Mah.
+3 + 1,150 m2 / 140 m2,1. Kat,7 Yaşında,Kombi,Doğalgaz,,,32.500 TL,İzmir / Karabağlar / Sevgi Mah.
+3 + 1,130 m2 / 120 m2,Ara Kat,3 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,40.000 TL,İzmir / Menderes / Kasımpaşa Mah.
+1 + 1,50 m2 / 45 m2,Yüksek Giriş,2 Yaşında,Klima,,"Güney, Batı",Eşyalı,18.000 TL,İzmir / Menemen / Irmak Mah.
+3 + 1,125 m2 / 115 m2,Yüksek Giriş,4 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,40.000 TL,İzmir / Bayraklı / Osmangazi Mah.
+1 + 1,50 m2 / 40 m2,Ara Kat,10 Yaşında,Merkezi (Pay Öl...,Doğalgaz,Güney,Eşyalı,14.000 TL,İzmir / Menemen / İnönü Mah.
+2 + 1,90 m2 / 80 m2,1. Kat,3 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,30.000 TL,İzmir / Karşıyaka / Donanmacı Mah.
+2 + 1,100 m2 / 79 m2,2. Kat,31 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu, Batı",Eşyalı Değil,29.000 TL,İzmir / Narlıdere / Yenikale Mah.
+2 + 1,80 m2 / 75 m2,3. Kat,30 Yaşında,Isıtma Yok,Kömür-Odun,Batı,Eşyalı Değil,20.000 TL,İzmir / Karşıyaka / Alaybey Mah.
+1 + 1,80 m2 / 65 m2,Giriş Katı,30 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı,35.000 TL,İzmir / Urla / M. Fevzi Çakmak Mah.
+2 + 0,60 m2 / 55 m2,2. Kat,5 Yaşında,Kombi,,"Güney, Doğu",Eşyalı,21.000 TL,İzmir / Menemen / Gazi Mustafa Kemal Mah.
+3 + 1,105 m2 / 100 m2,3. Kat,25 Yaşında,Klima,Elektrik,,Eşyalı Değil,18.000 TL,İzmir / Menemen / Kasımpaşa Mah.
+2 + 1,55 m2 / 50 m2,3. Kat,5 Yaşında,Klima,,"Kuzey, Doğu",Eşyalı,16.000 TL,İzmir / Menemen / Gazi Mustafa Kemal Mah.
+2 + 1,110 m2 / 100 m2,3. Kat,31 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,30.000 TL,İzmir / Konak / Çankaya Mah.
+2 + 1,95 m2 / 85 m2,2. Kat,2 Yaşında,Merkezi (Pay Öl...,Doğalgaz,"Kuzey, Batı",Eşyalı Değil,42.000 TL,İzmir / Karşıyaka / Şemikler Mah.
+1 + 1,50 m2 / 40 m2,Bahçe Katı,1 Yaşında,Klima,Elektrik,"Kuzey, Güney, Doğu, Batı",Eşyalı,27.000 TL,İzmir / Karaburun / Merkez Mah.
+1 + 1,52 m2 / 40 m2,1. Kat,5 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı,27.000 TL,İzmir / Karşıyaka / Şemikler Mah.
+3 + 1,190 m2 / 180 m2,4. Kat,16 Yaşında,Kombi,Doğalgaz,Batı,Eşyalı Değil,51.000 TL,İzmir / Karşıyaka / Goncalar Mah.
+1 + 1,44 m2 / 40 m2,Ara Kat,6 Yaşında,Yerden Isıtma,Doğalgaz,Doğu,Eşyalı,22.000 TL,İzmir / Buca / Yaylacık Mah.
+3 + 0,75 m2 / 70 m2,2. Kat,35 Yaşında,Isıtma Yok,Kömür-Odun,,Eşyalı Değil,15.000 TL,İzmir / Konak / Selçuk Mah.
+1 + 1,50 m2 / 45 m2,3. Kat,40 Yaşında,Isıtma Yok,Elektrik,"Kuzey, Batı",Eşyalı Değil,21.000 TL,İzmir / Konak / Alsancak Mah.
+2 + 0,90 m2 / 80 m2,Yüksek Giriş,35 Yaşında,Kombi,,,,20.000 TL,İzmir / Konak / Murat Reis Mah.
+2 + 1,120 m2 / 100 m2,Giriş Katı,21 Yaşında,Isıtma Yok,,,Eşyalı Değil,16.000 TL,İzmir / Karabağlar / Selvili Mah.
+3 + 1,120 m2 / 110 m2,Ara Kat,25 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,16.000 TL,İzmir / Ödemiş / Hürriyet Mah.
+3 + 1,160 m2 / 130 m2,16. Kat,1 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,83.000 TL,İzmir / Bayraklı / Mansuroğlu Mah.
+2 + 1,100 m2 / 85 m2,2. Kat,10 Yaşında,Kombi,Doğalgaz,"Güney, Batı",Eşyalı Değil,32.000 TL,İzmir / Karşıyaka / Şemikler Mah.
+3 + 1,110 m2 / 95 m2,2. Kat,24 Yaşında,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,25.000 TL,İzmir / Bayraklı / Adalet Mah.
+3 + 1,120 m2 / 110 m2,2. Kat,31 Yaşında,Kombi,,"Kuzey, Batı",Eşyalı Değil,20.000 TL,İzmir / Karabağlar / Yunus Emre Mah.
+2 + 1,95 m2 / 90 m2,2. Kat,18 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,28.000 TL,İzmir / Bayraklı / Adalet Mah.
+3 + 1,193 m2 / 149 m2,21 ve üzeri,9 Yaşında,Merkezi (Pay Öl...,Doğalgaz,"Kuzey, Batı",Eşyalı Değil,115.000 TL,İzmir / Konak / Çınarlı Mah.
+1 + 1,49 m2 / 45 m2,Ara Kat,8 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı,20.000 TL,İzmir / Buca / Kozağaç Mah.
+3 + 1,148 m2 / 137 m2,2. Kat,25 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu",Eşyalı Değil,37.500 TL,İzmir / Konak / Piri Reis Mah.
+1 + 1,31 m2 / 28 m2,Bahçe Katı,Sıfır Bina,Klima,,Güney,Eşyalı Değil,22.000 TL,İzmir / Dikili / Çandarlı Mah.
+2 + 1,100 m2 / 90 m2,4. Kat,8 Yaşında,Kombi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı Değil,21.000 TL,İzmir / Torbalı / Ayrancılar Mah.
+1 + 1,60 m2 / 44 m2,Zemin,2 Yaşında,Isıtma Yok,,"Güney, Doğu",Eşyalı Değil,16.000 TL,İzmir / Foça / Yenibağarası Mah.
+1 + 1,76 m2 / 56 m2,3. Kat,5 Yaşında,Merkezi (Pay Öl...,,"Güney, Batı",Eşyalı,43.000 TL,İzmir / Bornova / Kazımdirik Mah.
+1 + 1,40 m2 / 35 m2,Zemin,Sıfır Bina,Kombi,,,Eşyalı Değil,20.000 TL,İzmir / Seferihisar / Camikebir Mah.
+3 + 1,122 m2 / 114 m2,1. Kat,1 Yaşında,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,48.000 TL,İzmir / Bayraklı / Osmangazi Mah.
+1 + 1,50 m2 / 47 m2,Yüksek Giriş,Sıfır Bina,Kombi,Doğalgaz,"Kuzey, Doğu",Eşyalı Değil,18.000 TL,İzmir / Bornova / Doğanlar Mah.
+5 + 1,300 m2 / 275 m2,,10 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,175.000 TL,İzmir / Güzelbahçe / Kahramandere Mah.
+1 + 1,70 m2 / 65 m2,1. Kat,20 Yaşında,Klima,Elektrik,Doğu,Eşyalı,16.000 TL,İzmir / Konak / Alsancak Mah.
+3 + 1,133 m2 / 106 m2,6. Kat,16 Yaşında,Merkezi (Pay Öl...,Doğalgaz,Güney,Eşyalı Değil,35.000 TL,İzmir / Karşıyaka / Mustafa Kemal Mah.
+3 + 1,170 m2 / 150 m2,6. Kat,16 Yaşında,Kombi,,,Eşyalı Değil,37.000 TL,İzmir / Bayraklı / 75. Yıl Mah.
+1 + 1,55 m2 / 40 m2,2. Kat,Sıfır Bina,Klima,,"Güney, Batı",Eşyalı Değil,22.000 TL,İzmir / Foça / Mustafa Kemal Atatürk Mah.
+2 + 1,85 m2 / 75 m2,3. Kat,Sıfır Bina,Yerden Isıtma,,,,18.000 TL,İzmir / Bergama / Atatürk Mah.
+2 + 1,90 m2 / 85 m2,4. Kat,7 Yaşında,Kombi,Doğalgaz,Doğu,Eşyalı,25.000 TL,İzmir / Buca / Yaylacık Mah.
+3 + 1,130 m2 / 110 m2,En Üst Kat,10 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,45.000 TL,İzmir / Güzelbahçe / Yelki Mah.
+2 + 1,104 m2 / 76 m2,13. Kat,18 Yaşında,Merkezi,Doğalgaz,"Güney, Batı",Eşyalı Değil,53.000 TL,İzmir / Karşıyaka / Mavişehir Mah.
+3 + 1,140 m2 / 135 m2,3. Kat,16 Yaşında,Kombi,,"Güney, Doğu, Batı",Eşyalı Değil,23.500 TL,İzmir / Torbalı / Ertuğrul Mah.
+3 + 1,120 m2 / 110 m2,2. Kat,11 Yaşında,Isıtma Yok,,,Eşyalı Değil,50.000 TL,İzmir / Foça / İsmetpaşa Mah.
+3 + 1,170 m2 / 140 m2,5. Kat,9 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,33.500 TL,İzmir / Torbalı / Tepeköy Mah.
+2 + 1,85 m2 / 75 m2,Ara Kat,Sıfır Bina,Klima,Elektrik,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,24.900 TL,İzmir / Aliağa / Kurtuluş Mah.
+2 + 1,100 m2 / 80 m2,4. Kat,10 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,30.000 TL,İzmir / Konak / Fevzi Paşa Mah.
+3 + 1,120 m2 / 115 m2,Ara Kat,38 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,35.000 TL,İzmir / Konak / Piri Reis Mah.
+2 + 1,80 m2 / 70 m2,Bahçe Katı,5 Yaşında,Klima,,,Eşyalı Değil,28.000 TL,İzmir / Urla / Balıklıova Mah.
+2 + 1,160 m2 / 130 m2,Bodrum ve Zemin,15 Yaşında,Klima,Elektrik,,Eşyalı Değil,29.000 TL,İzmir / Buca / Gaziler Mah.
+3 + 1,120 m2 / 110 m2,Bahçe Katı,14 Yaşında,Kombi,Doğalgaz,,Eşyalı,35.000 TL,İzmir / Buca / Atatürk Mah.
+1 + 1,75 m2 / 70 m2,Yüksek Giriş,21 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,15.000 TL,İzmir / Karabağlar / Yunus Emre Mah.
+2 + 1,95 m2 / 85 m2,1. Kat,26 Yaşında,Kombi,,"Kuzey, Güney",Eşyalı Değil,28.000 TL,İzmir / Güzelbahçe / Siteler Mah.
+3 + 1,160 m2 / 140 m2,2. Kat,10 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,23.500 TL,İzmir / Torbalı / Muratbey Mah.
+2 + 1,90 m2 / 75 m2,1. Kat,6 Yaşında,Kombi,Doğalgaz,Doğu,Eşyalı Değil,24.500 TL,İzmir / Buca / Yaylacık Mah.
+2 + 1,100 m2 / 90 m2,Bahçe Katı,6 Yaşında,Klima,Elektrik,"Kuzey, Doğu",Eşyalı Değil,20.000 TL,İzmir / Foça / Kazım Dirik Mah.
+2 + 1,130 m2 / 110 m2,3. Kat,10 Yaşında,Doğalgaz Sobası,,,,20.000 TL,İzmir / Bayraklı / Tepekule Mah.
+2 + 1,100 m2 / 90 m2,3. Kat,40 Yaşında,Kombi,Doğalgaz,,,25.000 TL,İzmir / Konak / Murat Reis Mah.
+3 + 1,125 m2 / 120 m2,3. Kat,31 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu",Eşyalı,40.000 TL,İzmir / Karabağlar / Esenyalı Mah.
+2 + 1,100 m2 / 89 m2,En Üst Kat,12 Yaşında,Kombi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı Değil,25.000 TL,İzmir / Foça / Mustafa Kemal Atatürk Mah.
+1 + 1,50 m2 / 45 m2,1. Kat,7 Yaşında,Klima,,"Kuzey, Batı",Eşyalı,18.000 TL,İzmir / Buca / Kuruçeşme Mah.
+2 + 1,70 m2 / 65 m2,3. Kat,30 Yaşında,Isıtma Yok,Elektrik,Kuzey,Eşyalı Değil,18.000 TL,İzmir / Karşıyaka / Tuna Mah.
+3 + 1,135 m2 / 125 m2,6. Kat,22 Yaşında,Kombi,Doğalgaz,"Güney, Batı",Eşyalı,37.000 TL,İzmir / Bayraklı / Manavkuyu Mah.
+3 + 1,130 m2 / 110 m2,4. Kat,11 Yaşında,Kombi,,"Güney, Batı",Eşyalı Değil,25.000 TL,İzmir / Menemen / İsmet İnönü Mah.
+3 + 1,120 m2 / 110 m2,4. Kat,31 Yaşında,Kombi,,"Kuzey, Güney",Eşyalı,32.000 TL,İzmir / Karşıyaka / Aksoy Mah.
+3 + 1,160 m2 / 150 m2,Ara Kat,1 Yaşında,Kombi,Doğalgaz,,,30.000 TL,İzmir / Ödemiş / Zafer Mah.
+2 + 1,75 m2 / 70 m2,1. Kat,6 Yaşında,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,27.000 TL,İzmir / Karabağlar / Metin Oktay Mah.
+1 + 1,53 m2 / 43 m2,2. Kat,Sıfır Bina,Klima,Doğalgaz,,Eşyalı Değil,14.500 TL,İzmir / Menemen / Gazi Mustafa Kemal Mah.
+3 + 1,140 m2 / 125 m2,3. Kat,15 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu",Eşyalı Değil,37.500 TL,İzmir / Karşıyaka / Örnekköy Mah.
+1 + 0,55 m2 / 50 m2,Giriş Katı,29 Yaşında,Klima,,,,20.000 TL,İzmir / Balçova / Fevzi Çakmak Mah.
+2 + 1,98 m2 / 87 m2,Ara Kat,25 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,22.000 TL,İzmir / Buca / Yıldız Mah.
+2 + 1,44 m2 / 38 m2,2. Kat,Sıfır Bina,Kombi,Doğalgaz,Güney,,19.500 TL,İzmir / Buca / Menderes Mah.
+3 + 1,120 m2 / 110 m2,Yüksek Giriş,35 Yaşında,Klima,Elektrik,"Doğu, Batı",Eşyalı Değil,25.000 TL,İzmir / Karşıyaka / Bahariye Mah.
+2 + 1,90 m2 / 82 m2,4. Kat,7 Yaşında,Kombi,Doğalgaz,Doğu,Eşyalı Değil,26.500 TL,İzmir / Karşıyaka / Şemikler Mah.
+2 + 1,95 m2 / 90 m2,1. Kat,11 Yaşında,Kombi,,,Eşyalı Değil,22.500 TL,İzmir / Buca / Adatepe Mah.
+2 + 1,92 m2 / 90 m2,2. Kat,25 Yaşında,Isıtma Yok,,,Eşyalı Değil,13.000 TL,İzmir / Çiğli / Güzeltepe Mah.
+2 + 1,90 m2 / 70 m2,1. Kat,1 Yaşında,Kombi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı Değil,20.000 TL,İzmir / Menemen / Uğur Mumcu Mah.
+2 + 1,110 m2 / 97 m2,4. Kat,35 Yaşında,Klima,,,Eşyalı,30.000 TL,İzmir / Balçova / Onur Mah.
+1 + 1,50 m2 / 40 m2,7. Kat,3 Yaşında,Kombi,Doğalgaz,,Eşyalı,25.000 TL,İzmir / Çiğli / Balatçık Mah.
+1 + 1,80 m2 / 50 m2,Bahçe Katı,20 Yaşında,Belirtilmemiş,,,Eşyalı Değil,10.000 TL,İzmir / Karabağlar / Bozyaka Mah.
+3 + 1,140 m2 / 135 m2,,5 Yaşında,Klima,,"Doğu, Batı",Eşyalı,65.000 TL,İzmir / Çeşme / Çiftlik Mah.
+2 + 1,70 m2 / 60 m2,1. Kat,8 Yaşında,Merkezi (Pay Öl...,,,Eşyalı,32.500 TL,İzmir / Urla / Gülbahçe Mah.
+1 + 1,50 m2 / 45 m2,3. Kat,3 Yaşında,Jeotermal Isıtm...,,"Güney, Doğu",Eşyalı,35.000 TL,İzmir / Balçova / Korutürk Mah.
+3 + 1,135 m2 / 129 m2,Zemin,31 Yaşında,Klima,,Batı,Eşyalı,25.000 TL,İzmir / Bergama / Fatih Mah.
+2 + 1,130 m2 / 110 m2,4. Kat,30 Yaşında,Kat Kaloriferi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,17.000 TL,İzmir / Ödemiş / Atatürk Mah.
+2 + 1,120 m2 / 110 m2,4. Kat,30 Yaşında,Isıtma Yok,Elektrik,"Kuzey, Doğu, Batı",Eşyalı Değil,18.000 TL,İzmir / Buca / İnkılap Mah.
+2 + 1,85 m2 / 80 m2,2. Kat,29 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,27.000 TL,İzmir / Bornova / Kazımdirik Mah.
+2 + 1,100 m2 / 75 m2,Zemin,29 Yaşında,Klima,Elektrik,Doğu,Eşyalı,20.000 TL,İzmir / Çiğli / Ataşehir Mah.
+1 + 1,53 m2 / 48 m2,2. Kat,Sıfır Bina,Kombi,Doğalgaz,"Güney, Batı",Eşyalı,16.000 TL,İzmir / Buca / Atatürk Mah.
+1 + 1,65 m2 / 55 m2,2. Kat,3 Yaşında,Klima,,"Güney, Doğu",Eşyalı,40.000 TL,İzmir / Çeşme / İsmet İnönü Mah.
+3 + 1,130 m2 / 120 m2,Giriş Katı,35 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,29.000 TL,İzmir / Karabağlar / Bahçelievler Mah.
+1 + 1,50 m2 / 40 m2,Yüksek Giriş,1 Yaşında,Kombi,,"Güney, Doğu",Eşyalı,17.500 TL,İzmir / Menemen / Gazi Mustafa Kemal Mah.
+3 + 1,125 m2 / 115 m2,3. Kat,30 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,30.000 TL,İzmir / Karabağlar / Bahçelievler Mah.
+3 + 1,150 m2 / 140 m2,1. Kat,25 Yaşında,Isıtma Yok,Elektrik,,Eşyalı Değil,25.000 TL,İzmir / Konak / Altıntaş Mah.
+1 + 1,50 m2 / 40 m2,2. Kat,16 Yaşında,Klima,,"Güney, Batı",Eşyalı,40.000 TL,İzmir / Urla / İskele Mah.
+1 + 0,45 m2 / 40 m2,2. Kat,5 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı,15.000 TL,İzmir / Buca / Atatürk Mah.
+3 + 1,145 m2 / 135 m2,4. Kat,22 Yaşında,Klima,,,,20.000 TL,İzmir / Torbalı / Torbalı Mah.
+3 + 1,115 m2 / 110 m2,3. Kat,28 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,25.000 TL,İzmir / Karşıyaka / Tuna Mah.
+2 + 1,75 m2 / 70 m2,Ara Kat,Sıfır Bina,Yerden Isıtma,Doğalgaz,Doğu,Eşyalı Değil,21.000 TL,İzmir / Bergama / Fatih Mah.
+1 + 1,55 m2 / 50 m2,Ara Kat,7 Yaşında,Kombi,Doğalgaz,,Eşyalı,19.000 TL,İzmir / Buca / Kuruçeşme Mah.
+2 + 1,95 m2 / 85 m2,2. Kat,5 Yaşında,Kombi,,,Eşyalı Değil,19.500 TL,İzmir / Torbalı / Muratbey Mah.
+4 + 1,170 m2 / 160 m2,1. Kat,31 Yaşında,Merkezi (Pay Öl...,,Batı,Eşyalı Değil,65.000 TL,İzmir / Konak / Alsancak Mah.
+1 + 1,85 m2 / 64 m2,Yüksek Giriş,11 Yaşında,Kombi,,Batı,Eşyalı Değil,26.000 TL,İzmir / Karşıyaka / Tuna Mah.
+1 + 1,80 m2 / 70 m2,Yüksek Giriş,20 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,17.000 TL,İzmir / Bornova / Kızılay Mah.
+3 + 1,120 m2 / 100 m2,3. Kat,40 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Batı",,30.000 TL,İzmir / Karşıyaka / Donanmacı Mah.
+3 + 2,110 m2 / 90 m2,4. Kat,38 Yaşında,Klima,Elektrik,,Eşyalı Değil,25.000 TL,İzmir / Konak / Alsancak Mah.
+1 + 1,50 m2 / 45 m2,3. Kat,5 Yaşında,Kombi,Doğalgaz,Batı,Eşyalı Değil,18.500 TL,İzmir / Buca / Kuruçeşme Mah.
+1 + 1,71 m2 / 52 m2,8. Kat,16 Yaşında,Merkezi (Pay Öl...,,,Eşyalı Değil,32.000 TL,İzmir / Karşıyaka / Mavişehir Mah.
+1 + 1,97 m2 / 77 m2,Ara Kat,10 Yaşında,Merkezi,Doğalgaz,Güney,Eşyalı Değil,30.000 TL,İzmir / Bornova / Rafet Paşa Mah.
+3 + 1,135 m2 / 120 m2,5. Kat,30 Yaşında,Kombi,Doğalgaz,"Güney, Doğu",Eşyalı Değil,17.000 TL,İzmir / Torbalı / İnönü Mah.
+3 + 1,150 m2 / 145 m2,5. Kat,8 Yaşında,Merkezi (Pay Öl...,Doğalgaz,"Kuzey, Doğu",Eşyalı Değil,36.000 TL,İzmir / Menemen / 30 Ağustos Mah.
+3 + 1,150 m2 / 140 m2,3. Kat,40 Yaşında,Merkezi (Pay Öl...,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,40.000 TL,İzmir / Konak / Göztepe Mah.
+1 + 1,70 m2 / 59 m2,Bahçe Katı,30 Yaşında,Kombi,Doğalgaz,Kuzey,Eşyalı,21.000 TL,İzmir / Buca / Efeler Mah.
+1 + 1,52 m2 / 45 m2,4. Kat,2 Yaşında,Kombi,Doğalgaz,Doğu,Eşyalı Değil,27.000 TL,İzmir / Bornova / Erzene Mah.
+3 + 1,139 m2 / 119 m2,3. Kat,25 Yaşında,Kombi,Doğalgaz,Doğu,Eşyalı Değil,28.000 TL,İzmir / Karşıyaka / Tersane Mah.
+3 + 1,125 m2 / 112 m2,2. Kat,9 Yaşında,Kombi,,"Doğu, Batı",Eşyalı Değil,30.000 TL,İzmir / Buca / Çamlıkule Mah.
+3 + 1,170 m2 / 150 m2,Yüksek Giriş,14 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu, Batı",Eşyalı Değil,18.000 TL,İzmir / Bornova / Kavaklıdere Mah.
+2 + 1,90 m2 / 70 m2,4. Kat,12 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,28.500 TL,İzmir / Menderes / Gazipaşa Mah.
+3 + 1,165 m2 / 155 m2,3. Kat,6 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,42.000 TL,İzmir / Gaziemir / Dokuz Eylül Mah.
+2 + 1,147 m2 / 98 m2,Zemin,1 Yaşında,Merkezi (Pay Öl...,,,Eşyalı Değil,32.000 TL,İzmir / Seferihisar / Çolak İbrahim Bey Mah.
+2 + 1,100 m2 / 90 m2,1. Kat,35 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,25.000 TL,İzmir / Konak / Piri Reis Mah.
+2 + 1,79 m2 / 70 m2,6. Kat,Sıfır Bina,Kombi,Doğalgaz,,Eşyalı Değil,23.500 TL,İzmir / Buca / İzkent Mah.
+2 + 1,95 m2 / 85 m2,Yüksek Giriş,35 Yaşında,Kombi,Doğalgaz,,Eşyalı,26.500 TL,İzmir / Konak / Kemal Reis Mah.
+3 + 1,130 m2 / 115 m2,2. Kat,11 Yaşında,Kombi,,Doğu,Eşyalı Değil,27.000 TL,İzmir / Menemen / İstiklal Mah.
+3 + 1,187 m2 / 156 m2,4. Kat,26 Yaşında,Merkezi (Pay Öl...,,"Güney, Doğu",Eşyalı Değil,60.000 TL,İzmir / Karşıyaka / Mavişehir Mah.
+3 + 0,130 m2 / 119 m2,Ara Kat,30 Yaşında,Kombi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı Değil,29.000 TL,İzmir / Konak / Güneşli Mah.
+3 + 1,130 m2 / 120 m2,5. Kat,18 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu",Eşyalı Değil,28.000 TL,İzmir / Balçova / Çetin Emeç Mah.
+3 + 1,120 m2 / 99 m2,Giriş Katı,10 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,30.000 TL,İzmir / Foça / Mustafa Kemal Atatürk Mah.
+1 + 1,62 m2 / 60 m2,5. Kat,4 Yaşında,Kombi,Doğalgaz,,Eşyalı,23.000 TL,İzmir / Buca / Atatürk Mah.
+3 + 1,120 m2 / 115 m2,4. Kat,10 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,27.000 TL,İzmir / Karabağlar / Metin Oktay Mah.
+3 + 1,118 m2 / 115 m2,2. Kat,30 Yaşında,Isıtma Yok,Elektrik,"Doğu, Batı",Eşyalı Değil,24.500 TL,İzmir / Karşıyaka / Aksoy Mah.
+3 + 1,130 m2 / 120 m2,En Üst Kat,35 Yaşında,Merkezi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,30.000 TL,İzmir / Karşıyaka / Bahçelievler Mah.
+1 + 1,50 m2 / 40 m2,3. Kat,2 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,25.000 TL,İzmir / Buca / Akıncılar Mah.
+2 + 1,100 m2 / 90 m2,4. Kat,26 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,19.000 TL,İzmir / Torbalı / Ertuğrul Mah.
+3 + 1,120 m2 / 110 m2,3. Kat,35 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı,42.500 TL,İzmir / Karabağlar / Esenyalı Mah.
+1 + 1,90 m2 / 75 m2,Giriş Katı,7 Yaşında,Klima,,Batı,Eşyalı,40.000 TL,İzmir / Çeşme / Ilıca Mah.
+3 + 1,130 m2 / 113 m2,2. Kat,7 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,25.000 TL,İzmir / Torbalı / Torbalı Mah.
+2 + 1,100 m2 / 90 m2,Zemin,30 Yaşında,Isıtma Yok,,,Eşyalı,30.000 TL,İzmir / Balçova / Onur Mah.
+1 + 1,94 m2 / 90 m2,2. Kat,24 Yaşında,Kombi,Doğalgaz,"Güney, Batı",Eşyalı Değil,27.000 TL,İzmir / Bornova / Kazımdirik Mah.
+1 + 1,90 m2 / 70 m2,Giriş Katı,23 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",,30.000 TL,İzmir / Balçova / Çetin Emeç Mah.
+2 + 1,95 m2 / 85 m2,8. Kat,40 Yaşında,Klima,Elektrik,"Güney, Doğu",Eşyalı,32.000 TL,İzmir / Karabağlar / Arap Hasan Mah.
+1 + 1,75 m2 / 70 m2,En Üst Kat,20 Yaşında,Klima,Elektrik,Güney,Eşyalı Değil,13.000 TL,İzmir / Bayraklı / Çay Mah.
+1 + 1,50 m2 / 45 m2,2. Kat,Sıfır Bina,Kombi,Doğalgaz,Güney,Eşyalı,33.000 TL,İzmir / Bornova / Kazımdirik Mah.
+1 + 0,40 m2 / 38 m2,2. Kat,7 Yaşında,Kombi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı,14.000 TL,İzmir / Buca / Yaylacık Mah.
+3 + 1,130 m2 / 120 m2,En Üst Kat,35 Yaşında,Isıtma Yok,Elektrik,"Kuzey, Güney, Doğu",Eşyalı Değil,15.000 TL,İzmir / Bornova / Atatürk Mah.
+2 + 1,110 m2 / 100 m2,Yüksek Giriş,15 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,20.000 TL,İzmir / Buca / Adatepe Mah.
+1 + 1,40 m2 / 30 m2,1. Kat,Sıfır Bina,Kombi,,Doğu,Eşyalı Değil,25.000 TL,İzmir / Bornova / Doğanlar Mah.
+3 + 1,120 m2 / 110 m2,3. Kat,25 Yaşında,Belirtilmemiş,Elektrik,"Güney, Doğu",Eşyalı Değil,17.000 TL,İzmir / Bornova / Doğanlar Mah.
+1 + 0,17 m2 / 16 m2,Giriş Katı,25 Yaşında,Jeotermal Isıtm...,,Kuzey,Eşyalı,24.000 TL,İzmir / Balçova / Korutürk Mah.
+2 + 0,60 m2 / 58 m2,Yüksek Giriş,5 Yaşında,Kombi,,"Güney, Batı",Eşyalı,25.000 TL,İzmir / Çiğli / Balatçık Mah.
+2 + 1,85 m2 / 79 m2,4. Kat,34 Yaşında,Kombi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı,33.500 TL,İzmir / Bornova / Kızılay Mah.
+2 + 1,110 m2 / 65 m2,Bahçe Katı,4 Yaşında,Klima,,"Güney, Doğu",Eşyalı,110.000 TL,İzmir / Çeşme / Cumhuriyet Mah.
+1 + 1,65 m2 / 60 m2,En Üst Kat,7 Yaşında,Merkezi,Doğalgaz,"Güney, Doğu",Eşyalı,29.000 TL,İzmir / Çiğli / Balatçık Mah.
+2 + 1,85 m2 / 80 m2,2. Kat,2 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,24.000 TL,İzmir / Konak / Zafertepe Mah.
+2 + 1,75 m2 / 68 m2,11. Kat,5 Yaşında,Merkezi (Pay Öl...,,"Güney, Batı",Eşyalı Değil,48.000 TL,İzmir / Bornova / Kazımdirik Mah.
+4 + 1,300 m2 / 150 m2,,Sıfır Bina,Isı Pompası,Akaryakıt,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,94.000 TL,İzmir / Seferihisar / Akarca Mah.
+4 + 1,200 m2 / 109 m2,Bahçe Katı,Sıfır Bina,Kombi,,"Güney, Batı",Eşyalı Değil,65.000 TL,İzmir / Torbalı / İnönü Mah.
+2 + 1,100 m2 / 90 m2,2. Kat,31 Yaşında,Klima,Elektrik,,Eşyalı Değil,22.000 TL,İzmir / Konak / Alsancak Mah.
+3 + 1,120 m2 / 115 m2,4. Kat,30 Yaşında,Kombi,Doğalgaz,"Güney, Batı",Eşyalı Değil,20.000 TL,İzmir / Çiğli / Egekent Mah.
+3 + 0,130 m2 / 110 m2,Ara Kat,25 Yaşında,Kombi,Doğalgaz,Güney,,28.000 TL,İzmir / Buca / Efeler Mah.
+3 + 1,110 m2 / 100 m2,Yüksek Giriş,35 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı Değil,45.000 TL,İzmir / Karşıyaka / Bahriye Üçok Mah.
+1 + 1,45 m2 / 40 m2,1. Kat,8 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı,25.000 TL,İzmir / Çiğli / Balatçık Mah.
+3 + 1,125 m2 / 120 m2,1. Kat,35 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu, Batı",Eşyalı Değil,30.000 TL,İzmir / Karabağlar / Bahçelievler Mah.
+3 + 1,130 m2 / 120 m2,Ara Kat,16 Yaşında,Klima,Elektrik,"Doğu, Batı",Eşyalı Değil,25.000 TL,İzmir / Bornova / Karacaoğlan Mah.
+2 + 1,95 m2 / 90 m2,2. Kat,16 Yaşında,Isıtma Yok,,"Doğu, Batı",Eşyalı Değil,17.000 TL,İzmir / Gaziemir / Irmak Mah.
+3 + 1,200 m2 / 180 m2,,25 Yaşında,Kombi,Doğalgaz,"Güney, Doğu, Batı",Eşyalı Değil,50.000 TL,İzmir / Urla / Kalabak Mah.
+2 + 1,90 m2 / 80 m2,1. Kat,5 Yaşında,Kombi,Doğalgaz,Doğu,Eşyalı,23.000 TL,İzmir / Buca / Yıldız Mah.
+3 + 1,160 m2 / 135 m2,12. Kat,21 Yaşında,Merkezi (Pay Öl...,Doğalgaz,"Güney, Batı",Eşyalı Değil,64.000 TL,İzmir / Karşıyaka / Mavişehir Mah.
+1 + 1,49 m2 / 45 m2,Ara Kat,7 Yaşında,Klima,Elektrik,Doğu,Eşyalı,26.000 TL,İzmir / Urla / Yaka Mah.
+3 + 1,150 m2 / 122 m2,6. Kat,Sıfır Bina,Merkezi (Pay Öl...,Doğalgaz,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,45.000 TL,İzmir / Karabağlar / Ali Fuat Cebesoy Mah.
+1 + 0,32 m2 / 29 m2,Ara Kat,Sıfır Bina,Merkezi,Doğalgaz,,Eşyalı Değil,25.000 TL,İzmir / Bornova / Kazımdirik Mah.
+3 + 1,140 m2 / 110 m2,,10 Yaşında,Klima,Elektrik,"Kuzey, Güney, Doğu, Batı",Eşyalı,250.000 TL,İzmir / Çeşme / Alaçatı Mah.
+4 + 1,250 m2 / 140 m2,,16 Yaşında,Klima,,,Eşyalı,160.000 TL,İzmir / Çeşme / Üniversite Mah.
+2 + 1,90 m2 / 80 m2,5. Kat,25 Yaşında,Kombi,Doğalgaz,"Kuzey, Doğu",Eşyalı,36.000 TL,İzmir / Konak / Murat Reis Mah.
+1 + 1,70 m2 / 50 m2,1. Kat,7 Yaşında,Merkezi (Pay Öl...,Doğalgaz,,Eşyalı,30.000 TL,İzmir / Gaziemir / Beyazevler Mah.
+2 + 1,65 m2 / 60 m2,Yüksek Giriş,29 Yaşında,Isıtma Yok,Elektrik,Batı,Eşyalı Değil,12.000 TL,İzmir / Bayraklı / Yamanlar Mah.
+2 + 1,109 m2 / 95 m2,3. Kat,29 Yaşında,Jeotermal Isıtm...,,Kuzey,Eşyalı,45.000 TL,İzmir / Balçova / Korutürk Mah.
+1 + 1,45 m2 / 37 m2,Ara Kat,Sıfır Bina,Yerden Isıtma,Doğalgaz,Güney,Eşyalı Değil,14.000 TL,İzmir / Menemen / Gazi Mustafa Kemal Mah.
+2 + 1,120 m2 / 110 m2,,15 Yaşında,Klima,Elektrik,"Kuzey, Güney, Doğu, Batı",Eşyalı Değil,42.000 TL,İzmir / Urla / Kuşçular Mah.
+2 + 1,170 m2 / 100 m2,2. Kat,4 Yaşında,Klima,,,Eşyalı,11.500 TL,İzmir / Menderes / Şaşal Mah.
+2 + 1,105 m2 / 94 m2,Yüksek Giriş,5 Yaşında,Kombi,Doğalgaz,Doğu,Eşyalı Değil,26.000 TL,İzmir / Çiğli / Şirintepe Mah.
+1 + 1,65 m2 / 60 m2,2. Kat,1 Yaşında,Kombi,Doğalgaz,"Güney, Batı",Eşyalı Değil,17.000 TL,İzmir / Buca / Kozağaç Mah.
+3 + 1,140 m2 / 135 m2,3. Kat,26 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı,30.000 TL,İzmir / Konak / Kahramanlar Mah.
+1 + 1,50 m2 / 45 m2,Ara Kat,Sıfır Bina,Kombi,Doğalgaz,"Kuzey, Güney, Doğu, Batı",,18.000 TL,İzmir / Menemen / Gazi Mustafa Kemal Mah.
+2 + 1,82 m2 / 75 m2,2. Kat,35 Yaşında,Kombi,Doğalgaz,"Kuzey, Güney",Eşyalı Değil,20.000 TL,İzmir / Çiğli / Evka - 2 Mah.
+4 + 1,170 m2 / 115 m2,,21 Yaşında,Kat Kaloriferi,,"Kuzey, Doğu, Batı",Eşyalı Değil,55.000 TL,İzmir / Çeşme / Fahrettinpaşa Mah.
+3 + 1,125 m2 / 118 m2,5. Kat,40 Yaşında,Kombi,Doğalgaz,,Eşyalı Değil,29.000 TL,İzmir / Konak / Piri Reis Mah.
+1 + 1,55 m2 / 50 m2,Ara Kat,8 Yaşında,Kombi,Doğalgaz,Güney,Eşyalı,21.000 TL,İzmir / Buca / Atatürk Mah.
+1 + 1,75 m2 / 67 m2,Yüksek Giriş,Sıfır Bina,Kombi,Doğalgaz,,Eşyalı Değil,34.000 TL,İzmir / Balçova / Eğitim Mah.
+1 + 1,58 m2 / 50 m2,7. Kat,3 Yaşında,Merkezi (Pay Öl...,,,Eşyalı,40.000 TL,İzmir / Konak / Akdeniz Mah.
+3 + 1,130 m2 / 125 m2,1. Kat,23 Yaşında,Kombi,Doğalgaz,"Doğu, Batı",Eşyalı Değil,27.000 TL,İzmir / Konak / Altıntaş Mah.
+2 + 1,95 m2 / 85 m2,Zemin,32 Yaşında,Klima,Elektrik,"Kuzey, Doğu",Eşyalı Değil,13.500 TL,İzmir / Bayraklı / Çiçek Mah.
